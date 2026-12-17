@@ -1,0 +1,3364 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>telc Deutsch B2 – Hausaufgabe Dialog (3 Lượt nói): Tiere – eine gute Geschenkidee?</title>
+  <style>
+    :root {
+      --purple-dark: #4b3664;
+      --purple-mid: #634982;
+      --purple-soft: #eeebf4;
+      --purple-tint: #f8f6fb;
+      --purple-border: #cfc6de;
+      --plum-dark: #7a2e63;
+      --plum-soft: #f9edf5;
+      --plum-border: #dfb8d2;
+      --indigo-dark: #2f4375;
+      --indigo-soft: #edf1fa;
+      --indigo-border: #c2cde8;
+      --green-dark: #1f5f3a;
+      --green-soft: #eef8f1;
+      --green-border: #b5dcc2;
+      --text-main: #1b1822;
+      --text-muted: #524961;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 20px 16px 56px;
+      background: #f2f0f6;
+      color: var(--text-main);
+      font-family: "Times New Roman", Times, Georgia, serif;
+      font-size: 15.5px;
+      line-height: 1.54;
+    }
+
+    /* Toolbar */
+    .toolbar {
+      max-width: 920px;
+      margin: 0 auto 18px;
+      background: #ffffff;
+      border: 1px solid var(--purple-border);
+      border-top: 3px solid var(--purple-dark);
+      border-radius: 6px;
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-family: "Segoe UI", Arial, sans-serif;
+      box-shadow: 0 3px 12px rgba(75, 54, 100, 0.08);
+    }
+
+    .toolbar-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--purple-dark);
+    }
+
+    .toolbar-sub {
+      display: block;
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 5px;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: "Segoe UI", Arial, sans-serif;
+      transition: all 0.16s ease;
+    }
+
+    .btn-primary {
+      background: var(--purple-dark);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: #3a2850; }
+
+    .btn-save {
+      background: var(--plum-dark);
+      color: #ffffff;
+    }
+    .btn-save:hover { background: #5e204b; }
+
+    .btn-outline {
+      background: var(--purple-soft);
+      color: var(--purple-dark);
+      border: 1px solid var(--purple-border);
+    }
+    .btn-outline:hover { background: #e2dced; }
+
+    .btn-danger {
+      background: #fff2f5;
+      color: #9b1c3c;
+      border: 1px solid #e6b8c4;
+    }
+    .btn-danger:hover { background: #ffe0e8; }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      background: var(--purple-dark);
+      color: #ffffff;
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 11px 16px;
+      border-radius: 6px;
+      box-shadow: 0 8px 24px rgba(45, 29, 68, 0.28);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: all 0.22s ease;
+      z-index: 9999;
+      max-width: 390px;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    /* Page Sheet (Google Docs Style) */
+    .page-sheet {
+      max-width: 920px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 36px 42px 48px;
+      box-shadow: 0 4px 22px rgba(55, 38, 78, 0.1);
+      border: 1px solid #e2dce9;
+    }
+
+    /* Header Box matching Google Docs Reference */
+    .gdoc-header {
+      background: var(--purple-soft);
+      border-top: 4px solid var(--purple-dark);
+      border-bottom: 1px solid var(--purple-border);
+      text-align: center;
+      padding: 18px 20px 16px;
+      margin-bottom: 18px;
+    }
+
+    .gdoc-kicker {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--purple-dark);
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .gdoc-header h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+      font-weight: 700;
+      color: #000000;
+    }
+
+    .gdoc-meta {
+      font-size: 14.5px;
+      color: var(--text-main);
+    }
+
+    .gdoc-meta strong { color: var(--purple-dark); }
+
+    .student-bar {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 22px;
+      font-size: 14.5px;
+    }
+
+    .student-bar td {
+      border: 1px solid var(--purple-border);
+      background: var(--purple-tint);
+      padding: 7px 10px;
+    }
+
+    .inline-input {
+      border: none;
+      border-bottom: 1.5px dotted var(--purple-mid);
+      background: transparent;
+      font-family: "Times New Roman", Times, Georgia, serif;
+      font-size: 14.5px;
+      color: var(--purple-dark);
+      font-weight: 700;
+      padding: 1px 4px;
+      width: 62%;
+      outline: none;
+    }
+    .inline-input:focus {
+      border-bottom: 1.5px solid var(--purple-dark);
+      background: #ffffff;
+    }
+
+    /* Section Headings */
+    .section-title {
+      background: var(--purple-soft);
+      border-left: 5px solid var(--purple-dark);
+      color: var(--purple-dark);
+      padding: 8px 14px;
+      font-size: 16.5px;
+      font-weight: 700;
+      margin: 26px 0 14px;
+      letter-spacing: 0.2px;
+    }
+
+    .sub-heading {
+      font-size: 15.8px;
+      font-weight: 700;
+      color: var(--purple-dark);
+      border-bottom: 1.5px solid var(--purple-border);
+      padding-bottom: 4px;
+      margin: 18px 0 10px;
+    }
+
+    /* Accent Box with Thick Purple Left Border (Google Docs Reference Style) */
+    .summary-box {
+      border: 1px solid var(--purple-border);
+      border-left: 4.5px solid var(--purple-dark);
+      background: #ffffff;
+      padding: 13px 17px;
+      margin-bottom: 16px;
+    }
+
+    .summary-box p {
+      margin: 0 0 9px;
+      text-align: justify;
+    }
+    .summary-box p:last-child { margin-bottom: 0; }
+
+    .para-label {
+      color: var(--purple-dark);
+      font-weight: 700;
+      display: block;
+      margin-bottom: 3px;
+    }
+
+    .vi-trans {
+      color: var(--text-muted);
+      font-size: 14.3px;
+      border-top: 1px dashed var(--purple-border);
+      padding-top: 8px;
+      margin-top: 8px !important;
+    }
+
+    /* Tables */
+    table.doc-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8px 0 18px;
+      font-size: 14.3px;
+    }
+
+    table.doc-table th {
+      background: var(--purple-dark);
+      color: #ffffff;
+      text-align: left;
+      padding: 8px 10px;
+      border: 1px solid var(--purple-dark);
+      font-weight: 700;
+    }
+
+    table.doc-table td {
+      padding: 7px 10px;
+      border: 1px solid var(--purple-border);
+      vertical-align: top;
+    }
+
+    table.doc-table tr:nth-child(even) td {
+      background: var(--purple-tint);
+    }
+
+    /* List Cards for Solutions & Questions */
+    .info-list-box {
+      border: 1px solid var(--purple-border);
+      background: var(--purple-tint);
+      padding: 11px 16px;
+      margin-bottom: 16px;
+    }
+
+    .info-list-box.indigo-box {
+      background: var(--indigo-soft);
+      border-color: var(--indigo-border);
+      border-left: 4px solid var(--indigo-dark);
+    }
+
+    .info-list-box ul {
+      margin: 4px 0 0;
+      padding-left: 20px;
+    }
+
+    .info-list-box li {
+      margin-bottom: 6px;
+      text-align: justify;
+    }
+    .info-list-box li:last-child { margin-bottom: 0; }
+
+    /* Grammar Quick Cards */
+    .grammar-card {
+      border: 1px solid var(--purple-border);
+      border-left: 4px solid var(--purple-dark);
+      background: var(--purple-tint);
+      padding: 11px 15px;
+      margin-bottom: 12px;
+    }
+
+    .grammar-card.g2 {
+      border-color: var(--plum-border);
+      border-left-color: var(--plum-dark);
+      background: var(--plum-soft);
+    }
+
+    .grammar-card.g3 {
+      border-color: var(--indigo-border);
+      border-left-color: var(--indigo-dark);
+      background: var(--indigo-soft);
+    }
+
+    .grammar-head {
+      font-weight: 700;
+      font-size: 15.2px;
+      margin-bottom: 5px;
+      color: var(--purple-dark);
+    }
+
+    .grammar-card.g2 .grammar-head { color: var(--plum-dark); }
+    .grammar-card.g3 .grammar-head { color: var(--indigo-dark); }
+
+    .grammar-formula {
+      background: #ffffff;
+      border: 1px dashed #bfb5cf;
+      padding: 5px 10px;
+      margin: 5px 0 7px;
+      font-size: 14.2px;
+    }
+
+    .grammar-card ul {
+      margin: 4px 0 0;
+      padding-left: 20px;
+    }
+
+    .grammar-card li { margin-bottom: 4px; }
+
+    /* 3-Turn Flow Strip */
+    .telc-flow-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 10px 0 16px;
+    }
+
+    .telc-step {
+      background: var(--purple-tint);
+      border: 1px solid var(--purple-border);
+      border-top: 3px solid var(--purple-dark);
+      padding: 9px 11px;
+      font-size: 13.8px;
+      line-height: 1.42;
+    }
+
+    .telc-step strong {
+      display: block;
+      color: var(--purple-dark);
+      margin-bottom: 3px;
+      font-size: 14px;
+    }
+
+    /* Phase Banner inside Dialogue */
+    .phase-bar {
+      background: var(--purple-dark);
+      color: #ffffff;
+      padding: 7px 14px;
+      font-size: 14.8px;
+      font-weight: 700;
+      margin: 20px 0 12px;
+    }
+
+    /* Dialogue Turn Card */
+    .turn-card {
+      border: 1px solid var(--purple-border);
+      margin-bottom: 16px;
+      background: #ffffff;
+    }
+
+    .turn-head {
+      background: var(--purple-soft);
+      border-bottom: 1px solid var(--purple-border);
+      padding: 8px 12px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .turn-card.role-b .turn-head {
+      background: #f6edf4;
+      border-bottom-color: var(--plum-border);
+    }
+
+    .role-badge {
+      font-weight: 700;
+      color: var(--purple-dark);
+      font-size: 15px;
+    }
+
+    .turn-card.role-b .role-badge { color: var(--plum-dark); }
+
+    .gram-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 3px;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .tag-g1 { background: #e5dcf2; color: var(--purple-dark); border: 1px solid var(--purple-border); }
+    .tag-g2 { background: #f5deed; color: var(--plum-dark); border: 1px solid var(--plum-border); }
+    .tag-g3 { background: #dfe7f7; color: var(--indigo-dark); border: 1px solid var(--indigo-border); }
+
+    .mode-badge {
+      display: inline-block;
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 3px;
+      margin-right: 4px;
+      background: #ede6f7;
+      color: var(--purple-dark);
+      border: 1px solid var(--purple-border);
+    }
+
+    .mode-badge.is-vi {
+      background: #fff3e6;
+      color: #8c4700;
+      border: 1px solid #ecc9a0;
+    }
+
+    .turn-status {
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 3px;
+      background: #f1edf7;
+      color: #6f6285;
+    }
+
+    .turn-status.done {
+      background: #e2f3e8;
+      color: #215e38;
+    }
+
+    .turn-body { padding: 11px 14px 13px; }
+
+    .source-box {
+      background: #f5f2fa;
+      border: 1px solid var(--purple-border);
+      border-left: 3.5px solid var(--purple-dark);
+      padding: 8px 12px;
+      margin: 4px 0 8px;
+      font-size: 14.4px;
+    }
+
+    .source-box.g2-box {
+      background: var(--plum-soft);
+      border-color: var(--plum-border);
+      border-left-color: var(--plum-dark);
+    }
+
+    .source-box.g3-box {
+      background: var(--indigo-soft);
+      border-color: var(--indigo-border);
+      border-left-color: var(--indigo-dark);
+    }
+
+    .source-orig {
+      display: block;
+      margin-top: 5px;
+      padding: 6px 10px;
+      background: #ffffff;
+      border: 1px dashed #c8bed8;
+      color: #1b1822;
+      font-size: 15px;
+    }
+
+    .vocab-hint-strip {
+      background: #ffffff;
+      border: 1px dashed var(--purple-border);
+      padding: 6px 10px;
+      margin: 6px 0 8px;
+      font-size: 13.8px;
+      color: #3f3550;
+    }
+    .vocab-hint-strip strong { color: var(--purple-dark); }
+
+    .redemittel-strip {
+      background: var(--indigo-soft);
+      border: 1px solid var(--indigo-border);
+      border-left: 3.5px solid var(--indigo-dark);
+      padding: 6px 10px;
+      margin: 0 0 8px;
+      font-size: 13.6px;
+      color: #1f2d4f;
+    }
+    .redemittel-strip strong { color: var(--indigo-dark); }
+
+    .task-instruction-box {
+      background: var(--purple-soft);
+      border: 1px solid var(--purple-border);
+      border-left: 4px solid var(--plum-dark);
+      padding: 10px 14px;
+      margin-bottom: 12px;
+      font-size: 14.5px;
+    }
+
+    .group-row td {
+      background: var(--purple-soft) !important;
+      color: var(--purple-dark);
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .context-part {
+      font-size: 14.3px;
+      color: #4f465e;
+      background: #faf9fc;
+      border: 1px solid #e7e1f0;
+      padding: 7px 10px;
+      margin-bottom: 6px;
+      text-align: justify;
+    }
+
+    .context-part .ctx-tag {
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 10.8px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--purple-dark);
+      background: #e9e2f4;
+      padding: 1px 6px;
+      border-radius: 3px;
+      margin-right: 6px;
+    }
+
+    .turn-textarea {
+      width: 100%;
+      min-height: 76px;
+      border: 1.5px solid var(--purple-mid);
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin: 4px 0 6px;
+      font-family: "Times New Roman", Times, Georgia, serif;
+      font-size: 15.5px;
+      line-height: 1.5;
+      color: #1c1230;
+      background: #ffffff;
+      resize: vertical;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .turn-textarea:focus {
+      border-color: var(--purple-dark);
+      box-shadow: 0 0 0 3px rgba(75, 54, 100, 0.14);
+    }
+
+    .turn-textarea.is-filled {
+      border-color: #3f7a56;
+      background: #fcfefd;
+    }
+
+    .turn-footer-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-top: 6px;
+    }
+
+    .btn-hint {
+      border: 1px solid var(--purple-border);
+      background: #f6f3fb;
+      color: var(--purple-dark);
+      border-radius: 4px;
+      padding: 4px 10px;
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-hint:hover { background: #e9e1f5; }
+
+    .inline-solution {
+      display: none;
+      margin-top: 8px;
+      padding: 8px 11px;
+      background: var(--green-soft);
+      border: 1px solid var(--green-border);
+      border-left: 3.5px solid #2c7a4b;
+      font-size: 14.3px;
+      color: #163d26;
+    }
+    .inline-solution.open { display: block; }
+
+    .sol-note {
+      display: block;
+      margin-top: 4px;
+      font-size: 13.2px;
+      color: #386649;
+      font-style: italic;
+    }
+
+    /* Live Assembled Dialogue & Lösung Panel */
+    .compiled-box {
+      border: 2px solid var(--purple-dark);
+      background: #ffffff;
+      margin: 12px 0 22px;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .compiled-head {
+      background: var(--purple-dark);
+      color: #ffffff;
+      padding: 11px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .compiled-title { font-size: 14.5px; font-weight: 700; }
+
+    .progress-pill {
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    .compiled-controls {
+      background: var(--purple-soft);
+      border-bottom: 1px solid var(--purple-border);
+      padding: 10px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 13px;
+    }
+
+    .role-rename {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .role-rename input[type="text"] {
+      width: 108px;
+      padding: 4px 8px;
+      border: 1px solid var(--purple-border);
+      border-radius: 4px;
+      font-size: 13px;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: var(--purple-dark);
+      font-weight: 600;
+    }
+
+    .compiled-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    /* Result Tabs */
+    .result-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      background: #f3eff9;
+      border-bottom: 1px solid var(--purple-border);
+      padding: 8px 14px 0;
+      gap: 6px;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .tab-btn {
+      border: 1px solid transparent;
+      border-bottom: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 13px;
+      border-radius: 5px 5px 0 0;
+      cursor: pointer;
+    }
+    .tab-btn:hover { color: var(--purple-dark); background: rgba(255, 255, 255, 0.6); }
+    .tab-btn.active {
+      background: #ffffff;
+      color: var(--purple-dark);
+      border-color: var(--purple-border);
+      margin-bottom: -1px;
+      padding-bottom: 9px;
+    }
+
+    .tab-panel {
+      display: none;
+      padding: 18px 22px;
+      background: #ffffff;
+    }
+    .tab-panel.active { display: block; }
+
+    .script-line {
+      margin-bottom: 12px;
+      padding: 9px 13px;
+      border-left: 3.5px solid var(--purple-dark);
+      background: #faf9fc;
+      text-align: justify;
+    }
+
+    .script-line.is-b {
+      border-left-color: var(--plum-dark);
+      background: #fdf8fb;
+    }
+
+    .script-speaker {
+      display: block;
+      font-weight: 700;
+      color: var(--purple-dark);
+      margin-bottom: 3px;
+      font-size: 14.5px;
+    }
+
+    .script-line.is-b .script-speaker { color: var(--plum-dark); }
+
+    .student-hl {
+      color: #2c1452;
+      font-weight: 700;
+      background: #ede6f7;
+      padding: 0 3px;
+      border-radius: 2px;
+    }
+
+    .model-hl {
+      color: #164f2c;
+      font-weight: 700;
+      background: #ddf2e4;
+      padding: 0 3px;
+      border-radius: 2px;
+    }
+
+    .missing-slot {
+      color: #9b4d7d;
+      font-style: italic;
+      background: #fae9f3;
+      padding: 0 5px;
+      border-radius: 3px;
+      font-size: 14px;
+    }
+
+    .compare-item {
+      border: 1px solid var(--purple-border);
+      margin-bottom: 12px;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .compare-head {
+      background: var(--purple-soft);
+      padding: 6px 12px;
+      border-bottom: 1px solid var(--purple-border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--purple-dark);
+    }
+
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .compare-col {
+      padding: 9px 12px;
+      font-size: 14.5px;
+      line-height: 1.48;
+    }
+
+    .compare-col.col-student {
+      border-right: 1px solid var(--purple-border);
+      background: #ffffff;
+    }
+
+    .compare-col.col-solution { background: #f4fbf6; }
+
+    .col-label {
+      display: block;
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+      color: var(--purple-dark);
+    }
+
+    .compare-col.col-solution .col-label { color: #21663c; }
+
+    /* Checklist & Teacher Box */
+    .checklist {
+      border: 1px solid var(--purple-border);
+      background: var(--purple-tint);
+      padding: 10px 15px;
+      margin-bottom: 16px;
+    }
+    .checklist div { margin-bottom: 5px; }
+    .checklist div:last-child { margin-bottom: 0; }
+
+    .teacher-wrap {
+      border: 1px dashed var(--plum-dark);
+      background: var(--plum-soft);
+      margin: 10px 0 18px;
+    }
+
+    .teacher-head {
+      background: #f3e0ed;
+      border-bottom: 1px dashed var(--plum-border);
+      padding: 5px 10px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--plum-dark);
+    }
+
+    .teacher-lines {
+      padding: 4px 12px 8px;
+      outline: none;
+      font-size: 14.5px;
+      line-height: 28px;
+      color: var(--plum-dark);
+      background-image: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 27px,
+        #dfb8d2 27px,
+        #dfb8d2 28px
+      );
+      background-position: 0 3px;
+    }
+    .h-6 { min-height: 172px; }
+
+    /* Cloud Sync & Saved Students Dashboard */
+    .sync-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #ece7f5;
+      color: var(--purple-dark);
+      border: 1px solid var(--purple-border);
+    }
+    .sync-pill.saved { background: #e5f5eb; color: #1d5e37; border-color: #b4dfc4; }
+    .sync-pill.syncing { background: #fff6e0; color: #8c5a00; border-color: #e8cfa0; }
+    .sync-pill.error { background: #fdecee; color: #9c1c36; border-color: #ebb6c1; }
+
+    .roster-panel {
+      border: 1.5px solid var(--purple-border);
+      border-left: 4.5px solid var(--purple-dark);
+      background: #faf8fd;
+      padding: 12px 15px;
+      margin-bottom: 18px;
+      border-radius: 4px;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .roster-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .roster-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--purple-dark);
+    }
+
+    .roster-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .roster-empty {
+      font-size: 12.8px;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    .student-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #ffffff;
+      border: 1px solid var(--purple-border);
+      border-radius: 6px;
+      padding: 6px 10px;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .student-chip:hover {
+      border-color: var(--purple-dark);
+      background: #f3effa;
+    }
+    .student-chip.active {
+      background: var(--purple-dark);
+      color: #ffffff;
+      border-color: var(--purple-dark);
+      box-shadow: 0 2px 8px rgba(75, 54, 100, 0.22);
+    }
+    .student-chip .chip-meta {
+      font-size: 11px;
+      opacity: 0.85;
+    }
+    .student-chip .chip-score {
+      background: #e2f4e9;
+      color: #195932;
+      font-weight: 700;
+      font-size: 11px;
+      padding: 1px 6px;
+      border-radius: 999px;
+    }
+    .student-chip.active .chip-score {
+      background: rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+    }
+    .chip-del {
+      border: none;
+      background: transparent;
+      color: inherit;
+      opacity: 0.65;
+      cursor: pointer;
+      font-size: 12px;
+      padding: 0 2px;
+    }
+    .chip-del:hover { opacity: 1; }
+
+    /* Longer Writing Area for Full-Paragraph Turns */
+    .turn-textarea.full-turn {
+      min-height: 158px;
+      line-height: 1.56;
+    }
+
+    .word-count-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 11.8px;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    /* AI Grading Buttons & Report Cards */
+    .btn-ai {
+      background: linear-gradient(135deg, #5b3b8c, #8a2c6e);
+      color: #ffffff;
+      border: none;
+      border-radius: 5px;
+      padding: 6px 12px;
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .btn-ai:hover:not(:disabled) {
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+    }
+    .btn-ai:disabled {
+      opacity: 0.6;
+      cursor: wait;
+    }
+
+    .ai-turn-box {
+      display: none;
+      margin-top: 10px;
+      border: 1.5px solid #bfa8de;
+      border-left: 4px solid #5b3b8c;
+      background: #faf7ff;
+      border-radius: 5px;
+      padding: 11px 14px;
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 13.2px;
+      line-height: 1.5;
+    }
+    .ai-turn-box.open { display: block; }
+
+    .ai-turn-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 8px;
+      padding-bottom: 6px;
+      border-bottom: 1px dashed #d6c8eb;
+    }
+
+    .ai-score-badge {
+      background: #4b3664;
+      color: #ffffff;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12.5px;
+    }
+
+    .ai-gram-pill {
+      display: inline-block;
+      font-size: 11.8px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+    .ai-gram-pill.ok { background: #e1f4e8; color: #1b5e35; }
+    .ai-gram-pill.warn { background: #fdecee; color: #9c1c36; }
+
+    .ai-err-list {
+      margin: 6px 0 8px;
+      padding-left: 18px;
+    }
+    .ai-err-list li { margin-bottom: 4px; }
+    .err-wrong { color: #a31c37; text-decoration: line-through; }
+    .err-right { color: #1b5e35; font-weight: 700; }
+
+    .ai-improved {
+      background: #eef8f1;
+      border: 1px solid #b8dfc6;
+      padding: 8px 11px;
+      border-radius: 4px;
+      margin-top: 6px;
+      font-family: "Times New Roman", Georgia, serif;
+      font-size: 14.8px;
+      color: #163d26;
+    }
+
+    .ai-overall-card {
+      border: 1.5px solid var(--purple-border);
+      border-radius: 6px;
+      overflow: hidden;
+      background: #ffffff;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .ai-overall-banner {
+      background: linear-gradient(135deg, #4b3664, #7a2e63);
+      color: #ffffff;
+      padding: 14px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .ai-big-score {
+      font-size: 26px;
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    .ai-criteria-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      padding: 14px 16px;
+      background: #faf8fd;
+      border-bottom: 1px solid var(--purple-border);
+    }
+
+    .ai-crit-item {
+      background: #ffffff;
+      border: 1px solid var(--purple-border);
+      border-radius: 5px;
+      padding: 9px 11px;
+      font-size: 12.8px;
+    }
+    .ai-crit-item strong { color: var(--purple-dark); }
+
+    .ai-overall-body {
+      padding: 14px 18px;
+      font-size: 13.5px;
+      line-height: 1.55;
+    }
+
+    @media (max-width: 680px) {
+      .page-sheet { padding: 20px 16px 32px; }
+      .inline-input { width: 100%; margin-top: 3px; }
+      .compare-grid, .telc-flow-strip, .ai-criteria-grid { grid-template-columns: 1fr; }
+      .compare-col.col-student { border-right: none; border-bottom: 1px solid var(--purple-border); }
+    }
+
+    @media print {
+      body { background: #ffffff; padding: 0; font-size: 12pt; }
+      .toolbar, .toast, .compiled-controls, .result-tabs, .btn-hint, .btn-ai, .roster-panel { display: none !important; }
+      .page-sheet { box-shadow: none; border: none; padding: 12px 18px; max-width: 100%; }
+      .turn-card, .grammar-card, .teacher-wrap, .script-line, .compare-item { break-inside: avoid; page-break-inside: avoid; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Action Toolbar -->
+  <div class="toolbar">
+    <div>
+      <span class="toolbar-title">💜 telc B2 (6 phút • 3 Lượt viết đầy đủ) + AI Chấm Bài &amp; Tự Động Lưu Trực Tuyến</span>
+      <span class="toolbar-sub">Nâng cấp đoạn A2/B1 ➜ B2 &amp; Dịch Việt–Đức • AI chấm từng lượt &amp; cả bài • Lưu tên &amp; kết quả học viên trên web.</span>
+    </div>
+    <div class="toolbar-actions">
+      <span id="sync-pill" class="sync-pill">⏳ Đang kết nối...</span>
+      <button class="btn btn-ai" id="btn-ai-top" onclick="gradeFullDialogue()">🤖 AI Chấm Cả Bài</button>
+      <button class="btn btn-save" onclick="scrollToCompiled()">✨ Kết quả &amp; Lösung</button>
+      <button class="btn btn-primary" onclick="copyForGoogleDocs()">📋 Copy sang Docs</button>
+      <button class="btn btn-outline" onclick="exportToWord()">📥 Tải phiếu (.doc)</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Document Sheet -->
+  <div id="doc-root" class="page-sheet">
+
+    <!-- Header -->
+    <div class="gdoc-header">
+      <div class="gdoc-kicker">TELC DEUTSCH B2 (TRUNG BÌNH – KHÁ) • SPRECHEN TEIL 2: DISKUSSION &amp; GRAMMATIK KAPITEL 4</div>
+      <h1>Tiere – eine gute Geschenkidee?</h1>
+      <div class="gdoc-meta">
+        <strong>Thời lượng thi:</strong> ~6 phút (3 lượt dài A ↔ B) &nbsp;|&nbsp;
+        <strong>Trọng tâm:</strong> Tự viết đầy đủ (Nâng cấp A2/B1 ➜ B2 &amp; Dịch Việt–Đức) • AI Chấm điểm
+      </div>
+    </div>
+
+    <table class="student-bar">
+      <tr>
+        <td width="40%"><strong>Học viên:</strong> <input id="student-name" class="inline-input" type="text" placeholder="Nhập tên học viên để lưu..." oninput="handleMetaChange()" /></td>
+        <td width="28%"><strong>Ngày:</strong> <input id="student-date" class="inline-input" type="text" placeholder=".../.../202..." oninput="handleMetaChange()" /></td>
+        <td width="32%"><strong>Giáo viên:</strong> <input id="teacher-name" class="inline-input" type="text" placeholder="Tên giáo viên..." oninput="handleMetaChange()" /></td>
+      </tr>
+    </table>
+
+    <!-- Saved Students Roster Panel (Persists Across Reloads) -->
+    <div class="roster-panel">
+      <div class="roster-top">
+        <span class="roster-title">📚 Danh sách học viên đã lưu trên web (<span id="roster-count">0</span>) – Bấm vào tên để xem lại bài làm &amp; điểm AI:</span>
+        <div style="display:flex; gap:6px; flex-wrap:wrap;">
+          <button type="button" class="btn btn-outline" style="padding:5px 10px; font-size:12px;" onclick="saveCurrentToCloud(true)">💾 Lưu ngay</button>
+          <button type="button" class="btn btn-primary" style="padding:5px 10px; font-size:12px;" onclick="startNewStudent()">➕ Học viên mới</button>
+        </div>
+      </div>
+      <div id="roster-list" class="roster-list">
+        <span class="roster-empty">Đang tải danh sách kết quả học viên đã lưu...</span>
+      </div>
+    </div>
+
+    <!-- ===================================================== -->
+    <!-- PHẦN 1: ĐỀ BÀI – TỪ VỰNG B2 – LUẬN ĐIỂM – REDEMITTEL -->
+    <!-- ===================================================== -->
+    <div class="section-title">PHẦN 1: ĐỀ BÀI TELC B2, KHO TỪ VỰNG &amp; REDEMITTEL HỘI THOẠI TỰ NHIÊN</div>
+
+    <div class="sub-heading">1.1. Đề bài telc B2 – Teil 2: Diskussion (Aufgabenstellung &amp; Impulstext)</div>
+    <div class="task-instruction-box">
+      <strong>📌 Aufgabenstellung (Yêu cầu đề thi – Phần 2: Thảo luận đôi A/B):</strong><br/>
+      <em>Lesen Sie den folgenden Zeitschriftenartikel. Diskutieren Sie anschließend mit Ihrer Partnerin / Ihrem Partner über den Inhalt des Textes, bringen Sie eigene Erfahrungen ein und äußern Sie Ihre Meinung. Begründen Sie Ihre Argumente und sprechen Sie über mögliche Lösungen.</em><br/>
+      <span style="color:var(--text-muted); font-size:13.8px;">(Đọc bài báo dưới đây để nắm ý – <strong>không học thuộc tóm tắt sẵn</strong>. Thảo luận cùng bạn thi về nội dung bài, lồng ghép trải nghiệm cá nhân, nêu &amp; bảo vệ quan điểm và bàn về giải pháp khả thi.)</span>
+    </div>
+
+    <div class="summary-box">
+      <span class="para-label">📰 Bài đọc đề bài: „Tiere – eine gute Geschenkidee?“ (Nội dung chi tiết theo 4 đoạn để học viên tự lấy ý &amp; tự tóm tắt)</span>
+      <p>
+        <strong>Đoạn 1 – Sức hấp dẫn của món quà thú cưng:</strong> Ältere Angehörige wünschen sich oft mehr Gesellschaft und tägliche Bewegung, während Kinder schon lange von einem eigenen Hund oder einer Katze träumen. Gerade vor Weihnachten oder einem großen Familienfest liegt daher der Gedanke nahe, ein Haustier zu verschenken. Die leuchtenden Kinderaugen unter dem Weihnachtsbaum und die staunenden Gäste versprechen ein besonders originelles Geschenk, das dem Beschenkten für viele Jahre einen treuen Gefährten an die Seite stellt.
+      </p>
+      <p>
+        <strong>Đoạn 2 – Mặt trái &amp; những câu hỏi cần cân nhắc kỹ:</strong> Genau darin liegt jedoch auch die Kehrseite: Selbst wenn man überzeugt ist, einen großen Herzenswunsch zu erfüllen, bleiben viele offene Fragen. Hätte sich der Beschenkte wirklich genau dieses Tier ausgesucht? Was passiert, wenn Mensch und Tier nicht harmonieren? Gibt es überhaupt genug Zeit, Geld und Wohnraum – und bleibt die Freude auch nach Wochen, Monaten oder Jahren erhalten? Einem Tier ein Zuhause zu geben, ist eine langfristige, verantwortungsvolle Aufgabe, die gründlich überlegt und keinesfalls spontan entschieden werden sollte.
+      </p>
+      <p>
+        <strong>Đoạn 3 – Bản chất sinh vật sống &amp; rủi ro mua bộc phát:</strong> Häufig sind Leichtfertigkeit, Mitleidskäufe kurz vor den Feiertagen oder der schnelle Kinderwunsch der Auslöser für den Kauf. Dabei wird oft vergessen, dass Tiere fühlende Lebewesen sind und keine normale Handelsware, die man nach dem Fest einfach wie einen Pullover umtauschen kann. Besonders bei Kindern kommt es immer wieder vor, dass die anfängliche Begeisterung für den ersehnten Vierbeiner rasch nachlässt.
+      </p>
+      <p>
+        <strong>Đoạn 4 – Giá trị giáo dục, sức khỏe &amp; câu hỏi mở:</strong> Auf der anderen Seite besitzt ein Haustier für Kinder einen wichtigen pädagogischen Wert, da sie im Alltag lernen, Verantwortung zu übernehmen. Und älteren Menschen schenkt ein Hund, der täglich ausgeführt werden muss, zugleich ein Stück Gesundheit und Aktivität. <em>Was also lässt sich abschließend empfehlen?</em>
+      </p>
+    </div>
+
+    <div class="sub-heading">1.2. Kho từ vựng &amp; Cụm từ ăn điểm B2 (Themenwortschatz &amp; Nützliche Wendungen)</div>
+    <table class="doc-table">
+      <thead>
+        <tr>
+          <th width="31%">Từ vựng / Cụm từ B2 (Deutsch)</th>
+          <th width="27%">Nghĩa tiếng Việt</th>
+          <th width="42%">Cách ghép câu tự nhiên (Kollokation)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="group-row">
+          <td colspan="3">🎁 Nhóm A: Quà tặng &amp; Cảm xúc ban đầu</td>
+        </tr>
+        <tr>
+          <td><strong>der / die Beschenkte, -n</strong></td>
+          <td>người được tặng quà</td>
+          <td><em>dem Beschenkten eine große Freude bereiten</em></td>
+        </tr>
+        <tr>
+          <td><strong>ein treuer Gefährte / Begleiter</strong></td>
+          <td>người bạn đồng hành trung thành</td>
+          <td><em>einen tierischen Begleiter für viele Jahre schenken</em></td>
+        </tr>
+        <tr>
+          <td><strong>als Überraschungsgeschenk</strong></td>
+          <td>như một món quà bất ngờ</td>
+          <td><em>ein Tier niemals als Überraschungsgeschenk kaufen</em></td>
+        </tr>
+        <tr>
+          <td><strong>sich etwas sehnlichst wünschen</strong></td>
+          <td>ao ước, khao khát điều gì</td>
+          <td><em>wenn jemand sich sehnlichst einen Hund wünscht</em></td>
+        </tr>
+        <tr class="group-row">
+          <td colspan="3">⚖️ Nhóm B: Trách nhiệm, Mặt trái &amp; Rủi ro</td>
+        </tr>
+        <tr>
+          <td><strong>langfristige Verantwortung übernehmen</strong></td>
+          <td>gánh vác trách nhiệm lâu dài</td>
+          <td><em>Die Haltung ist mit großer Verantwortung verbunden.</em></td>
+        </tr>
+        <tr>
+          <td><strong>Lebewesen statt Handelsware</strong></td>
+          <td>sinh vật sống chứ không phải hàng hóa</td>
+          <td><em>Tiere sind keine Ware, die einfach umgetauscht werden kann.</em></td>
+        </tr>
+        <tr>
+          <td><strong>der Spontankauf / Mitleidskauf</strong></td>
+          <td>mua bộc phát / mua vì thương hại</td>
+          <td><em>aus Mitleid oder Leichtfertigkeit spontan ein Tier kaufen</em></td>
+        </tr>
+        <tr>
+          <td><strong>die erste Begeisterung verfliegt</strong></td>
+          <td>sự hào hứng ban đầu nhanh tan biến</td>
+          <td><em>schnell das Interesse verlieren / überfordert sein</em></td>
+        </tr>
+        <tr>
+          <td><strong>im Tierheim landen / abgegeben werden</strong></td>
+          <td>bị bỏ rơi / bị đưa vào trại cứu hộ</td>
+          <td><em>Der Hund musste nach wenigen Monaten im Tierheim abgegeben werden.</em></td>
+        </tr>
+        <tr class="group-row">
+          <td colspan="3">🌱 Nhóm C: Lợi ích &amp; Giải pháp thiết thực</td>
+        </tr>
+        <tr>
+          <td><strong>einen pädagogischen Wert besitzen</strong></td>
+          <td>có giá trị giáo dục</td>
+          <td><em>Für Kinder besitzt ein Haustier einen hohen pädagogischen Wert.</em></td>
+        </tr>
+        <tr>
+          <td><strong>Gesellschaft &amp; tägliche Bewegung</strong></td>
+          <td>sự bầu bạn &amp; vận động hằng ngày</td>
+          <td><em>durch das tägliche Gassi-Gehen fit und gesund bleiben</em></td>
+        </tr>
+        <tr>
+          <td><strong>vorher genau absprechen</strong></td>
+          <td>bàn bạc, thống nhất kỹ từ trước</td>
+          <td><em>nur nach gründlicher Überlegung und vorheriger Absprache</em></td>
+        </tr>
+        <tr>
+          <td><strong>Gutschein + Stofftier / Ratgeber</strong></td>
+          <td>phiếu quà tặng + thú bông / sách hướng dẫn</td>
+          <td><em>einen Gutschein zusammen mit einem Ratgeber verschenken</em></td>
+        </tr>
+        <tr>
+          <td><strong>Tierpatenschaft / zur Probe betreuen</strong></td>
+          <td>bảo trợ động vật / chăm sóc thử</td>
+          <td><em>eine Tierpatenschaft übernehmen • ein Tier zur Probe betreuen</em></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sub-heading">1.3. Luận điểm trong bài: Ưu điểm (Vorteile) &amp; Nhược điểm (Nachteile)</div>
+    <table class="doc-table">
+    <div class="sub-heading">1.4. Các giải pháp đề xuất (Lösungsvorschläge – „Was also kann man empfehlen?“)</div>
+    <div class="info-list-box">
+      <ul>
+        <li><strong>Thảo luận trước với người nhận (<em>vorher absprechen / besprechen</em>):</strong> Không tạo bất ngờ bí mật; bàn bạc kỹ với người nhận (hoặc bố mẹ của trẻ) về thời gian, chi phí, dị ứng và không gian sống.</li>
+        <li><strong>Tặng phiếu quà tặng &amp; đồ dùng kèm theo (<em>Gutschein + Stofftier / Ratgeber</em>):</strong> Tặng <em>Gutschein</em> kèm thú bông hoặc sách hướng dẫn chăm sóc dưới cây thông Noel, sau lễ cùng đi chọn con vật phù hợp.</li>
+        <li><strong>Nhận bảo trợ động vật (<em>eine Tierpatenschaft übernehmen</em>):</strong> Nếu không đủ điều kiện nuôi tại nhà, có thể đăng ký bảo trợ một con vật tại trại cứu hộ (<em>Tierheim</em>) hoặc sở thú.</li>
+        <li><strong>Chăm sóc thử trước (<em>zur Probe betreuen</em>):</strong> Cho trẻ tập chăm thú cưng của hàng xóm/bạn bè hoặc đi dắt chó tình nguyện để kiểm tra sự hứng thú có bền lâu không.</li>
+      </ul>
+    </div>
+
+    <div class="sub-heading">1.5. Bộ Redemittel hội thoại tự nhiên &amp; Câu hỏi tương tác chuẩn telc B2</div>
+    <table class="doc-table">
+      <thead>
+        <tr>
+          <th width="26%">Chức năng trong hội thoại</th>
+          <th width="74%">Redemittel tự nhiên nên áp dụng (nói như trao đổi thật, không đọc văn viết)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1. Mở đầu &amp; Tóm tắt đề</strong></td>
+          <td>• <em>Lass uns direkt mit dem Text anfangen: In dem Artikel geht es um die Frage, ob ...</em><br/>• <em>Einerseits ..., andererseits ist es mit ... verbunden.</em></td>
+        </tr>
+        <tr>
+          <td><strong>2. Nêu quan điểm &amp; Lập luận</strong></td>
+          <td>• <em>Meiner Meinung / Ansicht nach ist ... überhaupt keine gute Idee, denn ...</em><br/>• <em>Ich sehe das ziemlich kritisch, weil ... • Auf der einen Seite ..., auf der anderen Seite ...</em></td>
+        </tr>
+        <tr>
+          <td><strong>3. Phản hồi bạn thi (Interaktion)</strong></td>
+          <td>• <strong>Đồng ý:</strong> <em>Da stimme ich dir voll und ganz zu! • Genau, das sehe ich genauso.</em><br/>• <strong>Bắt ý / Đồng ý một phần:</strong> <em>Das ist ein sehr wichtiger Punkt, den du da ansprichst! Zwar ..., trotzdem ...</em><br/>• <strong>Hỏi phản biện nhẹ:</strong> <em>Allerdings frage ich mich: Gibt es deiner Meinung nach Situationen, in denen ...?</em></td>
+        </tr>
+        <tr>
+          <td><strong>4. Đưa ví dụ thực tế</strong></td>
+          <td>• <em>Dazu fällt mir sofort ein Beispiel aus meinem Umfeld ein: ...</em><br/>• <em>Aus eigener Erfahrung / Aus meiner Nachbarschaft weiß ich, dass ...</em></td>
+        </tr>
+        <tr>
+          <td><strong>5. Đề xuất giải pháp</strong></td>
+          <td>• <em>Als sinnvolle Lösung würde ich vorschlagen, ... zu ...</em><br/>• <em>Auf diese Weise ..., aber man vermeidet ... • Darüber hinaus könnten wir / könnte man ...</em></td>
+        </tr>
+        <tr>
+          <td><strong>6. Chốt quan điểm chung (Fazit)</strong></td>
+          <td>• <em>Zusammenfassend können wir uns also darauf einigen: ...</em><br/>• <em>Alles in allem sind wir uns einig, dass ...</em></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="info-list-box indigo-box">
+      <strong>🗣️ 5 Câu hỏi tương tác đặt cuối mỗi lượt để chuyền bóng cho bạn thi (Fragen an den Partner):</strong>
+      <ul>
+        <li><strong>Hỏi quan điểm:</strong> <em>Wie siehst du das? Würdest du jemals ein Haustier verschenken?</em></li>
+        <li><strong>Hỏi góc nhìn ngược lại:</strong> <em>Gibt es deiner Meinung nach Situationen, in denen ein Haustier doch ein gutes Geschenk wäre?</em></li>
+        <li><strong>Hỏi trải nghiệm cá nhân:</strong> <em>Hast du selbst schon einmal erlebt, dass jemand mit einem geschenkten Tier überfordert war?</em></li>
+        <li><strong>Chuyển sang giải pháp:</strong> <em>Was würdest du stattdessen empfehlen? Welche Alternativen könntest du dir vorstellen?</em></li>
+        <li><strong>Hỏi đồng thuận giải pháp:</strong> <em>Was hältst du von diesem Vorschlag? Können wir uns darauf einigen, dass ...?</em></li>
+      </ul>
+    </div>
+
+    <!-- ===================================================== -->
+    <!-- PHẦN 2: ÔN NHANH 3 ĐIỂM NGỮ PHÁP KAPITEL 4 -->
+    <!-- ===================================================== -->
+    <div class="section-title">PHẦN 2: ÔN NHANH 3 NGỮ PHÁP KAPITEL 4 (ÁP DỤNG VÀO BÀI HỘI THOẠI)</div>
+
+    <div class="grammar-card">
+      <div class="grammar-head">G1. Generalisierende Relativsätze (Mệnh đề quan hệ khái quát: wer / wem / wen)</div>
+      <div class="grammar-formula">
+        <strong>Công thức:</strong> <strong>Wer / Wem / Wen</strong> + ... + <em>Verb (cuối vế 1)</em>, + <strong>(der / dem)</strong> + <em>Verb (vị trí 2)</em> ...<br/>
+        • <strong>Cùng cách</strong> (Nom ➜ Nom: <em>Wer ..., (der) ...</em>): có thể giữ hoặc lược bỏ <em>der</em>.<br/>
+        • <strong>Khác cách</strong> (Dat ➜ Nom: <em>Wem ..., der ...</em> | Akk ➜ Dat: <em>Wen ..., dem ...</em>): <strong>bắt buộc phải giữ</strong> đại từ <em>der / dem</em>.
+      </div>
+      <ul>
+        <li><em>Nom ➜ Nom:</em> <strong>Wer</strong> ein Haustier möchte, <strong>(der)</strong> braucht viel Zeit.</li>
+        <li><em>Dat ➜ Nom:</em> <strong>Wem</strong> Bewegung fehlt, <strong>der</strong> profitiert von einem Hund.</li>
+        <li><em>Akk ➜ Dat:</em> <strong>Wen</strong> die tägliche Arbeit belastet, <strong>dem</strong> sollte man kein Tier schenken.</li>
+      </ul>
+    </div>
+
+    <div class="grammar-card g2">
+      <div class="grammar-head">G2. Passiv mit Modalverb im Präsens und Präteritum (Bị động + Động từ khuyết thiếu)</div>
+      <div class="grammar-formula">
+        <strong>Präsens:</strong> Chủ ngữ bị động + <strong>darf / muss / kann / sollte</strong> + ... + <strong>Partizip II + werden</strong>.<br/>
+        <strong>Präteritum:</strong> Chủ ngữ bị động + <strong>musste / durfte / konnte / sollte</strong> + ... + <strong>Partizip II + werden</strong>.
+      </div>
+      <ul>
+        <li><em>Präsens:</em> Ein Tier <strong>darf</strong> nicht spontan <strong>gekauft werden</strong>.</li>
+        <li><em>Präteritum:</em> Der Hund <strong>musste</strong> nach wenigen Wochen im Tierheim <strong>abgegeben werden</strong>.</li>
+      </ul>
+    </div>
+
+    <div class="grammar-card g3">
+      <div class="grammar-head">G3. Angaben im Mittelfeld – Trật tự Te – Ka – Mo – Lo (+ Nhấn mạnh Position 1)</div>
+      <div class="grammar-formula">
+        <strong>Trật tự chuẩn:</strong> <strong>Te</strong>mporal <em>(Wann?)</em> ➜ <strong>Ka</strong>usal <em>(Warum?)</em> ➜ <strong>Mo</strong>dal <em>(Wie?)</em> ➜ <strong>Lo</strong>kal <em>(Wo/Wohin?)</em>.<br/>
+        <em>Mẹo nâng cao:</em> Muốn nhấn mạnh thành phần nào thì đưa thành phần đó lên <strong>Position 1</strong>, các thành phần còn lại giữ nguyên thứ tự.
+      </div>
+      <ul>
+        <li><em>Chuẩn:</em> Viele Leute kaufen <strong>kurz vor Weihnachten</strong> (Te) <strong>aus Mitleid</strong> (Ka) <strong>spontan</strong> (Mo) <strong>im Tiergeschäft</strong> (Lo) ein Tier.</li>
+        <li><em>Nhấn mạnh Pos. 1:</em> <strong>Kurz vor Weihnachten</strong> (Te) kaufen viele Leute <strong>aus Mitleid</strong> (Ka) <strong>spontan</strong> (Mo) <strong>im Tiergeschäft</strong> (Lo) ein Tier.</li>
+      </ul>
+    </div>
+
+    <!-- ===================================================== -->
+    <!-- PHẦN 3: BÀI TẬP 3 LƯỢT NÓI DÀI CHUẨN TELC B2 (~6 PHÚT) -->
+    <!-- ===================================================== -->
+    <div class="section-title">PHẦN 3: BÀI TẬP VỀ NHÀ – TỰ VIẾT ĐẦY ĐỦ 3 LƯỢT NÓI TELC B2 (~6 PHÚT • A ↔ B)</div>
+
+    <div class="telc-flow-strip">
+      <div class="telc-step">
+        <strong>🗣️ Lượt 1 (A1 ↔ B1 • ~2 phút)</strong>
+        Tóm tắt đề + Lập trường &amp; Nhược điểm chính (động vật không phải hàng hóa, mua bộc phát, rủi ro).
+      </div>
+      <div class="telc-step">
+        <strong>⚖️ Lượt 2 (A2 ↔ B2 • ~2 phút)</strong>
+        Phản hồi bạn thi + Ưu điểm (trẻ em, người lớn tuổi) + Phản biện trẻ nhanh chán &amp; Ví dụ thực tế.
+      </div>
+      <div class="telc-step">
+        <strong>💡 Lượt 3 (A3 ↔ B3 • ~2 phút)</strong>
+        Đề xuất 4 Giải pháp thiết thực (bàn bạc, Gutschein, Tierpatenschaft, chăm thử) &amp; Chốt Kết luận (Fazit).
+      </div>
+    </div>
+
+    <p style="margin-top:0; color: var(--text-muted); font-style: italic;">
+      <strong>Yêu cầu quan trọng (viết trọn vẹn cả đoạn dài ~5–6 câu/lượt, áp dụng Redemittel cho hội thoại tự nhiên):</strong><br/>
+      • <strong>Phần A (Lượt 1A, 1B, 2A):</strong> Đọc <em>bài mẫu cơ bản trình độ A2/B1</em> có sẵn ý ➜ Tự viết lại và <strong>nâng cấp toàn bộ đoạn lên trình độ B2</strong>, lồng ghép <strong>Redemittel hội thoại</strong> và <strong>chuyển câu in đậm theo đúng ngữ pháp Kapitel 4</strong>.<br/>
+      • <strong>Phần B (Lượt 2B, 3A, 3B):</strong> Đọc <em>đoạn Tiếng Việt đầy đủ</em> ➜ Tự <strong>dịch toàn bộ đoạn sang Tiếng Đức B2</strong> dựa trên hộp từ vựng + Redemittel gợi ý và áp dụng đúng ngữ pháp yêu cầu.<br/>
+      ➜ Viết xong lượt nào bạn có thể bấm <strong>„🤖 AI chấm lượt này“</strong> để nhận sửa lỗi ngay; toàn bộ bài làm &amp; điểm AI sẽ <strong>tự động lưu theo tên học viên trên web</strong>!
+    </p>
+
+    <!-- LƯỢT 1 -->
+    <div class="phase-bar">LƯỢT 1 (A1 ↔ B1 • ~2 PHÚT): TÓM TẮT ĐỀ + QUAN ĐIỂM &amp; NHƯỢC ĐIỂM CHÍNH</div>
+
+    <!-- Lượt 1A -->
+    <div class="turn-card role-a" data-turn="1">
+      <div class="turn-head">
+        <span class="role-badge">🗣️ Lượt 1 – A (Tóm tắt bài đọc + Lập trường &amp; Nhược điểm chính + Câu hỏi tương tác)</span>
+        <div>
+          <span class="mode-badge">🔄 Nâng cấp A2/B1 ➜ B2</span>
+          <span class="gram-tag tag-g2">G2: Passiv + Modalverb (Präsens)</span>
+          <span class="turn-status" id="status-1">Chưa viết</span>
+        </div>
+      </div>
+      <div class="turn-body">
+        <div class="source-box g2-box">
+          <strong>🎯 Bài mẫu cơ bản (A2/B1) – Hãy tự viết lại toàn bộ đoạn này lên trình độ B2 &amp; đổi câu in đậm sang Bị động + Modalverb (Präsens):</strong>
+          <span class="source-orig">„Hallo! Der Text spricht über Tiere als Geschenk zu Weihnachten oder zu einem Familienfest. Ein Tier macht Freude, aber man hat auch lange Verantwortung. Ich finde ein Tier als Überraschung nicht gut. Tiere sind Lebewesen und keine Sachen. <strong>Man darf Tiere nach den Feiertagen nicht einfach wie einen Pullover umtauschen.</strong> Wenn die Person nicht genug Zeit, Geld oder Platz hat, ist das sehr schlecht für das Tier und es kommt vielleicht ins Tierheim. Was denkst du? Würdest du ein Tier schenken?“</span>
+        </div>
+        <div class="redemittel-strip">
+          <strong>🗣️ Redemittel hội thoại tự nhiên (Lượt 1A):</strong>
+          <em>Lass uns direkt mit dem Text anfangen: In dem Artikel geht es um die Frage, ob ...</em> • <em>Einerseits ..., andererseits ...</em> • <em>Meiner Meinung nach ist ... überhaupt keine gute Idee, denn ...</em> • <em>Wie siehst du das? Würdest du jemals ...?</em>
+        </div>
+        <div class="vocab-hint-strip">
+          <strong>🧩 Gợi ý từ vựng &amp; cấu trúc nâng cấp B2:</strong>
+          <em>mit einer großen und langfristigen Verantwortung verbunden sein</em> • <em>als Überraschungsgeschenk</em> • <em>keine Handelsware</em> • <strong>Bị động (G2):</strong> <em>Tiere dürfen ... nicht einfach wie ein Pullover umgetauscht werden</em> • <em>der Beschenkte</em> • <em>leidet am Ende vor allem das Tier – und landet vielleicht sogar im Tierheim</em>
+        </div>
+        <div class="word-count-bar">
+          <span>✍️ Tự viết toàn bộ Lượt 1 – A bằng tiếng Đức B2 (~5–6 câu):</span>
+          <span id="wc-1">0 từ</span>
+        </div>
+        <textarea id="turn-1" class="turn-textarea full-turn" placeholder="Hallo! Lass uns direkt mit dem Text anfangen. In dem Artikel geht es um die Frage, ob ..." oninput="handleTurnInput(1)"></textarea>
+        <div class="turn-footer-row">
+          <span style="font-size:12.5px; color:var(--text-muted);">Mẹo: Dùng đúng Redemittel mở lời + nâng cấp danh từ B2 + giữ đúng câu Bị động.</span>
+          <div style="display:flex; gap:6px; flex-wrap:wrap;">
+            <button type="button" class="btn-ai" id="btn-ai-1" onclick="gradeSingleTurn(1)">🤖 AI chấm Lượt 1A</button>
+            <button type="button" class="btn-hint" onclick="toggleInlineSolution(1, this)">👁️ Xem Musterlösung 1A</button>
+          </div>
+        </div>
+        <div id="ai-turn-1" class="ai-turn-box"></div>
+        <div id="sol-1" class="inline-solution"></div>
+      </div>
+    </div>
+
+    <!-- Lượt 1B -->
+    <div class="turn-card role-b" data-turn="2">
+      <div class="turn-head">
+        <span class="role-badge">🗣️ Lượt 1 – B (Phản hồi A + Mua bộc phát/thương hại + Rủi ro &amp; Hỏi ngược về Ưu điểm)</span>
+        <div>
+          <span class="mode-badge">🔄 Nâng cấp A2/B1 ➜ B2</span>
+          <span class="gram-tag tag-g3">G3: Angaben im Mittelfeld (TeKaMoLo)</span>
+          <span class="turn-status" id="status-2">Chưa viết</span>
+        </div>
+      </div>
+      <div class="turn-body">
+        <div class="source-box g3-box">
+          <strong>🎯 Bài mẫu cơ bản (A2/B1) – Hãy tự viết lại toàn bộ đoạn này lên trình độ B2 &amp; sắp xếp câu in đậm theo trật tự Te – Ka – Mo – Lo:</strong>
+          <span class="source-orig">„Hallo! Ich bin auch deiner Meinung und möchte kein Tier als Überraschung schenken. Oft gibt es Probleme schon beim Kauf. <strong>Viele Leute kaufen ein Haustier. [Wann?: kurz vor Weihnachten | Warum?: aus Mitleid oder Leichtfertigkeit | Wie?: sehr spontan | Wo?: im Tiergeschäft].</strong> Man weiß auch nicht sicher, ob die Person dieses Tier selbst wollte und ob Tier und Mensch sich verstehen. Aber gibt es vielleicht Situationen, wo ein Haustier doch ein gutes Geschenk ist?“</span>
+        </div>
+        <div class="redemittel-strip">
+          <strong>🗣️ Redemittel hội thoại tự nhiên (Lượt 1B):</strong>
+          <em>Da stimme ich dir voll und ganz zu!</em> • <em>Meiner Ansicht nach ...</em> • <em>Außerdem bleibt immer die Unsicherheit, ob ...</em> • <em>Allerdings frage ich mich: Gibt es deiner Meinung nach Situationen, in denen ... wäre?</em>
+        </div>
+        <div class="vocab-hint-strip">
+          <strong>🧩 Gợi ý từ vựng &amp; cấu trúc nâng cấp B2:</strong>
+          <em>niemals ein Tier einfach als Überraschung verschenken</em> • <em>entstehen die Probleme oft schon beim Kauf</em> • <strong>TeKaMoLo (G3):</strong> <em>Viele Leute kaufen + [Te] + [Ka] + [Mo] + [Lo] + ein Haustier</em> (hoặc nhấn mạnh <em>Kurz vor Weihnachten</em> ở Pos. 1) • <em>ob der Beschenkte sich wirklich dieses Tier ausgesucht hätte</em> • <em>ob Tier und Mensch sich überhaupt verstehen</em>
+        </div>
+        <div class="word-count-bar">
+          <span>✍️ Tự viết toàn bộ Lượt 1 – B bằng tiếng Đức B2 (~4–5 câu):</span>
+          <span id="wc-2">0 từ</span>
+        </div>
+        <textarea id="turn-2" class="turn-textarea full-turn" placeholder="Hallo! Da stimme ich dir voll und ganz zu – ich würde auch niemals ..." oninput="handleTurnInput(2)"></textarea>
+        <div class="turn-footer-row">
+          <span style="font-size:12.5px; color:var(--text-muted);">Mẹo: Kiểm tra thứ tự Temporal ➜ Kausal ➜ Modal ➜ Lokal trước khi nộp.</span>
+          <div style="display:flex; gap:6px; flex-wrap:wrap;">
+            <button type="button" class="btn-ai" id="btn-ai-2" onclick="gradeSingleTurn(2)">🤖 AI chấm Lượt 1B</button>
+            <button type="button" class="btn-hint" onclick="toggleInlineSolution(2, this)">👁️ Xem Musterlösung 1B</button>
+          </div>
+        </div>
+        <div id="ai-turn-2" class="ai-turn-box"></div>
+        <div id="sol-2" class="inline-solution"></div>
+      </div>
+    </div>
+
+    <!-- LƯỢT 2 -->
+    <div class="phase-bar">LƯỢT 2 (A2 ↔ B2 • ~2 PHÚT): PHÂN TÍCH ƯU ĐIỂM (VORTEILE) + PHẢN BIỆN HAI CHIỀU &amp; VÍ DỤ THỰC TẾ</div>
+
+    <!-- Lượt 2A -->
+    <div class="turn-card role-a" data-turn="3">
+      <div class="turn-head">
+        <span class="role-badge">🗣️ Lượt 2 – A (Bắt ý B + Ưu điểm cho Trẻ em &amp; Người lớn tuổi + Phản biện trẻ nhanh chán)</span>
+        <div>
+          <span class="mode-badge">🔄 Nâng cấp A2/B1 ➜ B2</span>
+          <span class="gram-tag tag-g1">G1: Wem ... der (Dativ ➜ Nominativ)</span>
+          <span class="turn-status" id="status-3">Chưa viết</span>
+        </div>
+      </div>
+      <div class="turn-body">
+        <div class="source-box">
+          <strong>🎯 Bài mẫu cơ bản (A2/B1) – Hãy tự viết lại toàn bộ đoạn này lên B2 &amp; nối 2 câu in đậm bằng „Wem ..., der ...“:</strong>
+          <span class="source-orig">„Das ist ein guter Punkt! Natürlich hat ein Haustier große Vorteile: Für Kinder ist es gut für die Erziehung, weil sie Verantwortung lernen. Und für ältere Verwandte ist ein Hund gut für die Gesundheit. <strong>Jemandem fehlen im Alter Gesellschaft und Bewegung. Er bleibt durch tägliche Spaziergänge mit einem Hund fit und gesund.</strong> Aber ich finde es trotzdem nicht gut, wenn man spontan entscheidet. Bei Kindern sieht man oft, dass sie schnell kein Interesse mehr haben und am Ende die Eltern die ganze Arbeit machen müssen. Hast du schon mal erlebt, dass jemand mit einem geschenkten Tier überfordert war?“</span>
+        </div>
+        <div class="redemittel-strip">
+          <strong>🗣️ Redemittel hội thoại tự nhiên (Lượt 2A):</strong>
+          <em>Das ist ein sehr wichtiger Punkt, den du da ansprichst!</em> • <em>Auf der einen Seite ... • Auf der anderen Seite sehe ich das trotzdem kritisch, wenn ...</em> • <em>Gerade bei Kindern zeigt die Erfahrung, dass ...</em> • <em>Hast du selbst schon einmal erlebt, dass ...?</em>
+        </div>
+        <div class="vocab-hint-strip">
+          <strong>🧩 Gợi ý từ vựng &amp; cấu trúc nâng cấp B2:</strong>
+          <em>einen hohen pädagogischen Wert besitzen</em> • <em>Verantwortung übernehmen</em> • <em>ein echtes Stück Gesundheit bedeuten</em> • <strong>G1:</strong> <em>Wem im Alter Gesellschaft und Bewegung fehlen, der bleibt ...</em> • <em>wenn die Entscheidung spontan getroffen wird</em> • <em>die erste Begeisterung verfliegt oft schnell</em> • <em>mit einem geschenkten Tier überfordert sein</em>
+        </div>
+        <div class="word-count-bar">
+          <span>✍️ Tự viết toàn bộ Lượt 2 – A bằng tiếng Đức B2 (~5–6 câu):</span>
+          <span id="wc-3">0 từ</span>
+        </div>
+        <textarea id="turn-3" class="turn-textarea full-turn" placeholder="Das ist ein sehr wichtiger Punkt, den du da ansprichst! Auf der einen Seite hat ein Haustier ..." oninput="handleTurnInput(3)"></textarea>
+        <div class="turn-footer-row">
+          <span style="font-size:12.5px; color:var(--text-muted);">Mẹo: Dativ (<em>Wem</em>) ➜ Nominativ (<em>der</em>) khác cách nên <strong>bắt buộc phải giữ „der“</strong>.</span>
+          <div style="display:flex; gap:6px; flex-wrap:wrap;">
+            <button type="button" class="btn-ai" id="btn-ai-3" onclick="gradeSingleTurn(3)">🤖 AI chấm Lượt 2A</button>
+            <button type="button" class="btn-hint" onclick="toggleInlineSolution(3, this)">👁️ Xem Musterlösung 2A</button>
+          </div>
+        </div>
+        <div id="ai-turn-3" class="ai-turn-box"></div>
+        <div id="sol-3" class="inline-solution"></div>
+      </div>
+    </div>
+
+    <!-- Lượt 2B -->
+    <div class="turn-card role-b" data-turn="4">
+      <div class="turn-head">
+        <span class="role-badge">🗣️ Lượt 2 – B (Ví dụ thực tế + Rủi ro với người lớn tuổi &amp; Chuyển sang Giải pháp)</span>
+        <div>
+          <span class="mode-badge is-vi">🇻🇳➜🇩🇪 Dịch đoạn Việt – Đức B2</span>
+          <span class="gram-tag tag-g2">G2: Passiv + Modalverb (Präteritum)</span>
+          <span class="turn-status" id="status-4">Chưa viết</span>
+        </div>
+      </div>
+      <div class="turn-body">
+        <div class="source-box g2-box">
+          <strong>🎯 Dịch toàn bộ đoạn Tiếng Việt sau sang Tiếng Đức B2 (câu in đậm bắt buộc dùng Bị động + Modalverb ở thì Präteritum):</strong>
+          <span class="source-orig">„Có chứ, thật đáng tiếc! Nhắc đến chuyện này tôi nhớ ngay tới một ví dụ xung quanh mình: Một gia đình hàng xóm của tôi đã từng tặng cho các con họ một chú chó nhỏ vào dịp Giáng sinh. Lúc đầu niềm vui rất lớn, nhưng chỉ sau vài tuần bọn trẻ không còn hứng thú với việc dắt chó đi dạo hằng ngày nữa. <strong>Vài tháng sau lễ Giáng sinh, chú chó con của họ đã phải bị đưa vào trại cứu hộ động vật.</strong> Ngoài ra, với người thân lớn tuổi cũng cần phải suy nghĩ trước xem ai sẽ chăm sóc con vật nếu một ngày họ bị ốm. Vậy bạn sẽ gợi ý điều gì thay thế? Bạn có thể nghĩ ra giải pháp nào nếu ai đó thực sự khao khát có một chú chó hoặc một chú mèo?“</span>
+        </div>
+        <div class="redemittel-strip">
+          <strong>🗣️ Redemittel hội thoại tự nhiên (Lượt 2B):</strong>
+          <em>Ja, leider! Dazu fällt mir sofort ein Beispiel aus meinem Umfeld ein: ...</em> • <em>Außerdem muss man vorher bedenken, ...</em> • <em>Was würdest du stattdessen empfehlen? Welche Alternativen könntest du dir vorstellen, wenn ...?</em>
+        </div>
+        <div class="vocab-hint-strip">
+          <strong>🧩 Từ vựng B2 gợi ý (bám sát từng câu):</strong>
+          <em>eine Familie aus meiner Nachbarschaft</em> • <em>ihren Kindern einmal zu Weihnachten einen kleinen Hund schenken</em> • <em>am Anfang war die Freude riesig</em> • <em>schon nach wenigen Wochen keine Lust mehr auf das tägliche Gassi-Gehen haben</em> • <strong>G2 (Prät.):</strong> <em>Einige Monate nach Weihnachten musste ihr junger Hund im Tierheim abgegeben werden</em> • <em>wer sich um das Tier kümmert, falls sie einmal krank werden</em> • <em>sich wirklich sehnlichst ... wünschen</em>
+        </div>
+        <div class="word-count-bar">
+          <span>✍️ Dịch toàn bộ Lượt 2 – B sang tiếng Đức B2 (~5–6 câu):</span>
+          <span id="wc-4">0 từ</span>
+        </div>
+        <textarea id="turn-4" class="turn-textarea full-turn" placeholder="Ja, leider! Dazu fällt mir sofort ein Beispiel aus meinem Umfeld ein: ..." oninput="handleTurnInput(4)"></textarea>
+        <div class="turn-footer-row">
+          <span style="font-size:12.5px; color:var(--text-muted);">Mẹo: Chủ ngữ bị động số ít <em>ihr junger Hund</em> ➜ <em>musste ... abgegeben werden</em>.</span>
+          <div style="display:flex; gap:6px; flex-wrap:wrap;">
+            <button type="button" class="btn-ai" id="btn-ai-4" onclick="gradeSingleTurn(4)">🤖 AI chấm Lượt 2B</button>
+            <button type="button" class="btn-hint" onclick="toggleInlineSolution(4, this)">👁️ Xem Musterlösung 2B</button>
+          </div>
+        </div>
+        <div id="ai-turn-4" class="ai-turn-box"></div>
+        <div id="sol-4" class="inline-solution"></div>
+      </div>
+    </div>
+
+    <!-- LƯỢT 3 -->
+    <div class="phase-bar">LƯỢT 3 (A3 ↔ B3 • ~2 PHÚT): ĐỀ XUẤT GIẢI PHÁP / LỜI KHUYÊN &amp; CHỐT KẾT LUẬN CHUNG (FAZIT)</div>
+
+    <!-- Lượt 3A -->
+    <div class="turn-card role-a" data-turn="5">
+      <div class="turn-head">
+        <span class="role-badge">🗣️ Lượt 3 – A (Giải pháp 1 &amp; 2: Bàn bạc trước + Gutschein kèm thú bông/sách hướng dẫn)</span>
+        <div>
+          <span class="mode-badge is-vi">🇻🇳➜🇩🇪 Dịch đoạn Việt – Đức B2</span>
+          <span class="gram-tag tag-g1">G1: Wer ... (der) (Nom ➜ Nom)</span>
+          <span class="turn-status" id="status-5">Chưa viết</span>
+        </div>
+      </div>
+      <div class="turn-body">
+        <div class="source-box">
+          <strong>🎯 Dịch toàn bộ đoạn Tiếng Việt sau sang Tiếng Đức B2 (câu in đậm bắt buộc dùng „Wer ..., (der) ...“):</strong>
+          <span class="source-orig">„Đó thực sự là một ví dụ buồn cho thấy rõ ràng việc lên kế hoạch tốt quan trọng như thế nào. Như một giải pháp hợp lý, tôi sẽ đề xuất không bao giờ mua động vật một cách bí mật. <strong>Ai muốn tặng một con vật thì trước hết người đó nên bàn bạc kỹ quyết định này với người nhận.</strong> Nếu vẫn muốn đặt một món gì đó dưới cây thông Noel, người ta có thể tặng một phiếu quà tặng kèm một chú thú bông hoặc một cuốn sách hướng dẫn chăm sóc thú cưng. Sau dịp lễ, người nhận có thể tự bình tĩnh chọn một con vật thực sự phù hợp với mình. Bạn nghĩ sao về đề xuất này?“</span>
+        </div>
+        <div class="redemittel-strip">
+          <strong>🗣️ Redemittel hội thoại tự nhiên (Lượt 3A):</strong>
+          <em>Das ist wirklich ein trauriges Beispiel, das deutlich zeigt, wie wichtig ... ist.</em> • <em>Als sinnvolle Lösung würde ich vorschlagen, ... zu ...</em> • <em>Was hältst du von diesem Vorschlag?</em>
+        </div>
+        <div class="vocab-hint-strip">
+          <strong>🧩 Từ vựng B2 gợi ý (bám sát từng câu):</strong>
+          <em>eine gute Planung</em> • <em>ein Tier niemals heimlich kaufen</em> • <strong>G1:</strong> <em>Wer ein Tier verschenken möchte, (der) sollte diese Entscheidung zuerst genau mit dem Beschenkten absprechen</em> • <em>etwas unter den Weihnachtsbaum legen</em> • <em>einen Gutschein zusammen mit einem Stofftier oder einem Ratgeber über Tierpflege verschenken</em> • <em>nach den Feiertagen selbst in Ruhe ein Tier aussuchen, das wirklich zu ihm passt</em>
+        </div>
+        <div class="word-count-bar">
+          <span>✍️ Dịch toàn bộ Lượt 3 – A sang tiếng Đức B2 (~5–6 câu):</span>
+          <span id="wc-5">0 từ</span>
+        </div>
+        <textarea id="turn-5" class="turn-textarea full-turn" placeholder="Das ist wirklich ein trauriges Beispiel, das deutlich zeigt, ..." oninput="handleTurnInput(5)"></textarea>
+        <div class="turn-footer-row">
+          <span style="font-size:12.5px; color:var(--text-muted);">Mẹo: Cùng Nominativ (<em>Wer – der</em>) nên có thể giữ hoặc lược bỏ <em>der</em>.</span>
+          <div style="display:flex; gap:6px; flex-wrap:wrap;">
+            <button type="button" class="btn-ai" id="btn-ai-5" onclick="gradeSingleTurn(5)">🤖 AI chấm Lượt 3A</button>
+            <button type="button" class="btn-hint" onclick="toggleInlineSolution(5, this)">👁️ Xem Musterlösung 3A</button>
+          </div>
+        </div>
+        <div id="ai-turn-5" class="ai-turn-box"></div>
+        <div id="sol-5" class="inline-solution"></div>
+      </div>
+    </div>
+
+    <!-- Lượt 3B -->
+    <div class="turn-card role-b" data-turn="6">
+      <div class="turn-head">
+        <span class="role-badge">🗣️ Lượt 3 – B (Giải pháp 3 &amp; 4: Tierpatenschaft + Chăm thử &amp; Chốt Kết luận Fazit)</span>
+        <div>
+          <span class="mode-badge is-vi">🇻🇳➜🇩🇪 Dịch đoạn Việt – Đức B2</span>
+          <span class="gram-tag tag-g1">G1: Wen ... dem (Akk ➜ Dat)</span>
+          <span class="turn-status" id="status-6">Chưa viết</span>
+        </div>
+      </div>
+      <div class="turn-body">
+        <div class="source-box">
+          <strong>🎯 Dịch toàn bộ đoạn Tiếng Việt sau sang Tiếng Đức B2 (câu in đậm bắt buộc dùng „Wen ..., dem ...“):</strong>
+          <span class="source-orig">„Đúng rồi, tôi thấy đó là một ý tưởng xuất sắc! Bằng cách này sự bất ngờ vẫn đẹp, nhưng người ta tránh được những hậu quả xấu. Nếu thời gian hoặc không gian ở nhà không đủ, ngoài ra vẫn còn những giải pháp thay thế tốt khác. <strong>Ai cảm thấy áp lực bởi công việc hằng ngày với một con vật thì người ta có thể gợi ý cho người đó một sự bảo trợ động vật.</strong> Thêm vào đó, trẻ em trước hết có thể chăm sóc thử thú cưng của bạn bè để kiểm tra xem sự hứng thú có thực sự kéo dài không. Tóm lại chúng ta có thể thống nhất với nhau rằng: Thú cưng là một sự làm phong phú cuộc sống tuyệt vời, nhưng chỉ sau khi suy nghĩ kỹ lưỡng và bàn bạc trước – tuyệt đối không phải là một sự bất ngờ bộc phát!“</span>
+        </div>
+        <div class="redemittel-strip">
+          <strong>🗣️ Redemittel hội thoại tự nhiên (Lượt 3B):</strong>
+          <em>Genau, das finde ich eine hervorragende Idee!</em> • <em>Auf diese Weise ..., aber man vermeidet ...</em> • <em>Darüber hinaus / Außerdem könnten ...</em> • <em>Zusammenfassend können wir uns also darauf einigen: ...</em>
+        </div>
+        <div class="vocab-hint-strip">
+          <strong>🧩 Từ vựng B2 gợi ý (bám sát từng câu):</strong>
+          <em>böse Folgen vermeiden</em> • <em>falls die Zeit oder der Platz zu Hause doch nicht reichen</em> • <em>andere gute Alternativen</em> • <strong>G1:</strong> <em>Wen die tägliche Arbeit mit einem Tier belastet, dem kann man eine Tierpatenschaft empfehlen</em> • <em>erst einmal das Haustier von Freunden zur Probe betreuen, um zu testen, ob das Interesse wirklich anhält</em> • <em>eine wunderbare Bereicherung, aber nur nach gründlicher Überlegung und vorheriger Absprache – niemals als spontane Überraschung!</em>
+        </div>
+        <div class="word-count-bar">
+          <span>✍️ Dịch toàn bộ Lượt 3 – B sang tiếng Đức B2 (~6 câu):</span>
+          <span id="wc-6">0 từ</span>
+        </div>
+        <textarea id="turn-6" class="turn-textarea full-turn" placeholder="Genau, das finde ich eine hervorragende Idee! Auf diese Weise ..." oninput="handleTurnInput(6)"></textarea>
+        <div class="turn-footer-row">
+          <span style="font-size:12.5px; color:var(--text-muted);">Mẹo: <em>belasten</em> (+ Akk) ➜ <em>Wen</em>; <em>empfehlen</em> (+ Dat) ➜ <strong>bắt buộc giữ „dem“</strong>.</span>
+          <div style="display:flex; gap:6px; flex-wrap:wrap;">
+            <button type="button" class="btn-ai" id="btn-ai-6" onclick="gradeSingleTurn(6)">🤖 AI chấm Lượt 3B</button>
+            <button type="button" class="btn-hint" onclick="toggleInlineSolution(6, this)">👁️ Xem Musterlösung 3B</button>
+          </div>
+        </div>
+        <div id="ai-turn-6" class="ai-turn-box"></div>
+        <div id="sol-6" class="inline-solution"></div>
+      </div>
+    </div>
+
+    <!-- ===================================================== -->
+    <!-- PHẦN 4: KẾT QUẢ CUỐI CÙNG (HỘI THOẠI 6 PHÚT, AI CHẤM & LÖSUNG) -->
+    <!-- ===================================================== -->
+    <div id="compiled-section" class="section-title">PHẦN 4: KẾT QUẢ CUỐI CÙNG – HỘI THOẠI 3 LƯỢT (~6 PHÚT), AI CHẤM &amp; ĐỐI CHIẾU LÖSUNG</div>
+
+    <div class="compiled-box">
+      <div class="compiled-head">
+        <span class="compiled-title">💬 Endergebnis: Vollständiger telc-B2-Dialog (3 Lượt A ↔ B • ~6 Phút) &amp; AI Bewertung</span>
+        <span id="progress-pill" class="progress-pill">Tiến độ: 0 / 6 lượt viết</span>
+      </div>
+
+      <div class="compiled-controls">
+        <div class="role-rename">
+          <label for="name-a"><strong>Vai A:</strong></label>
+          <input id="name-a" type="text" value="Person A" oninput="handleMetaChange()" />
+          <label for="name-b"><strong>Vai B:</strong></label>
+          <input id="name-b" type="text" value="Person B" oninput="handleMetaChange()" />
+        </div>
+
+        <div class="compiled-actions">
+          <button class="btn btn-ai" id="btn-ai-main" onclick="gradeFullDialogue()">🤖 AI Chấm Toàn Bộ Bài</button>
+          <button class="btn btn-save" onclick="downloadDialogueDoc(false)">📥 Lưu hội thoại (.doc)</button>
+          <button class="btn btn-primary" onclick="downloadDialogueDoc(true)">✅ Lưu bài + Lösung &amp; AI (.doc)</button>
+          <button class="btn btn-outline" onclick="downloadDialogueTxt()">📄 Lưu (.txt)</button>
+          <button class="btn btn-outline" onclick="copyDialogueOnly()">📋 Copy</button>
+          <button id="btn-reset" class="btn btn-danger" onclick="requestReset()">🗑️ Xóa trắng ô</button>
+        </div>
+      </div>
+
+      <!-- Result View Tabs -->
+      <div class="result-tabs">
+        <button id="tab-btn-student" class="tab-btn active" onclick="switchResultTab('student')">💬 1. Hội thoại của bạn</button>
+        <button id="tab-btn-ai" class="tab-btn" onclick="switchResultTab('ai')">🤖 2. Kết quả AI Chấm</button>
+        <button id="tab-btn-compare" class="tab-btn" onclick="switchResultTab('compare')">⚖️ 3. Đối chiếu Musterlösung</button>
+        <button id="tab-btn-model" class="tab-btn" onclick="switchResultTab('model')">🏆 4. Toàn văn mẫu (~6 phút)</button>
+      </div>
+
+      <div id="panel-student" class="tab-panel active">
+        <div id="compiled-script"></div>
+      </div>
+
+      <div id="panel-ai" class="tab-panel">
+        <div id="ai-overall-container">
+          <p style="margin:0; color:var(--text-muted); font-style:italic;">
+            Chưa có kết quả chấm AI tổng thể cho hồ sơ này. Sau khi viết xong (hoặc viết ít nhất 1 lượt), hãy bấm nút <strong>„🤖 AI Chấm Toàn Bộ Bài“</strong> phía trên để nhận điểm theo 4 tiêu chí telc B2 và tự động lưu lại trên web.
+          </p>
+        </div>
+      </div>
+
+      <div id="panel-compare" class="tab-panel">
+        <p style="margin-top:0; font-size:14px; color:var(--text-muted); font-style:italic;">
+          So sánh toàn bộ từng lượt bạn tự viết bên trái với <strong>Musterlösung chuẩn telc B2</strong> bên phải.
+        </p>
+        <div id="compare-list"></div>
+      </div>
+
+      <div id="panel-model" class="tab-panel">
+        <p style="margin-top:0; font-size:14px; color:#21663c; font-style:italic;">
+          Đây là <strong>toàn văn hội thoại 3 lượt chuẩn thi telc B2 (~6 phút cho 2 thí sinh)</strong> đầy đủ Tóm tắt – Vorteile &amp; Nachteile – Ví dụ – 4 Giải pháp – Câu hỏi tương tác – Fazit và trọn vẹn 3 điểm ngữ pháp Kapitel 4.
+        </p>
+        <div id="model-script"></div>
+      </div>
+    </div>
+
+    <!-- ===================================================== -->
+    <!-- PHẦN 5: CHECKLIST TỰ KIỂM TRA & NHẬN XÉT CỦA GIÁO VIÊN -->
+    <!-- ===================================================== -->
+    <div class="section-title">PHẦN 5: CHECKLIST TỰ KIỂM TRA &amp; NHẬN XÉT CỦA GIÁO VIÊN</div>
+
+    <div class="checklist">
+      <div>☐ <strong>Tự viết trọn vẹn 3 lượt dài (~6 phút):</strong> Không để trống đoạn nào; mỗi lượt đủ 4–6 câu trôi chảy và có câu hỏi tương tác cuối lượt.</div>
+      <div>☐ <strong>Nâng cấp đúng B2 &amp; áp dụng đủ 3 ngữ pháp Kapitel 4:</strong> 1A (Passiv Präsens), 1B (TeKaMoLo), 2A (Wem...der), 2B (Passiv Präteritum), 3A (Wer...(der)), 3B (Wen...dem).</div>
+      <div>☐ <strong>Đã cho AI chấm &amp; đối chiếu Musterlösung:</strong> Xem lỗi sai AI chỉ ra, tự chỉnh lại vào ô viết để bài lưu trên web đạt điểm cao nhất.</div>
+      <div>☐ <strong>Đã nhập đúng Tên học viên:</strong> Kiểm tra biểu tượng <em>„☁️ Đã tự động lưu“</em> để giáo viên mở web lên là xem được ngay kết quả của bạn.</div>
+    </div>
+
+    <table class="doc-table">
+      <thead>
+        <tr>
+          <th width="38%">Tiêu chí đánh giá (Bewertung telc B2)</th>
+          <th width="12%" style="text-align:center;">Sehr gut</th>
+          <th width="12%" style="text-align:center;">Gut</th>
+          <th width="13%" style="text-align:center;">Üben</th>
+          <th width="25%">Ghi chú</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>G1: Generalisierende Relativsätze</strong> (2A, 3A, 3B)</td>
+          <td style="text-align:center;">☐</td>
+          <td style="text-align:center;">☐</td>
+          <td style="text-align:center;">☐</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td><strong>G2: Passiv mit Modalverb</strong> (1A Präsens, 2B Präteritum)</td>
+          <td style="text-align:center;">☐</td>
+          <td style="text-align:center;">☐</td>
+          <td style="text-align:center;">☐</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td><strong>G3: Angaben im Mittelfeld – TeKaMoLo</strong> (1B)</td>
+          <td style="text-align:center;">☐</td>
+          <td style="text-align:center;">☐</td>
+          <td style="text-align:center;">☐</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td><strong>Nâng cấp từ vựng B2 &amp; Tương tác telc B2</strong></td>
+          <td style="text-align:center;">☐</td>
+          <td style="text-align:center;">☐</td>
+          <td style="text-align:center;">☐</td>
+          <td></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="teacher-wrap">
+      <div class="teacher-head">🖍️ Giáo viên sửa lỗi &amp; Nhận xét chung (Tự động lưu cùng hồ sơ học viên):</div>
+      <div id="teacher-feedback-box" class="teacher-lines h-6" contenteditable="true" data-lines="6" oninput="handleMetaChange()"></div>
+    </div>
+
+  </div>
+
+  <script type="module">
+    import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js';
+    import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js';
+    import { getFirestore, collection, doc, setDoc, deleteDoc, onSnapshot } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js';
+
+    const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+    const COLLECTION_NAME = 'b2_tiere_telc_submissions';
+    const LOCAL_ROSTER_KEY = 'b2_tiere_telc_roster_v2';
+
+    let db = null;
+    let auth = null;
+    let currentUser = null;
+    let useLocalFallback = false;
+    let unsubscribeSubmissions = null;
+
+    // In-memory state for active student session & synced roster
+    let submissionsList = [];
+    let activeDocId = null;
+    let aiTurnGrades = {};
+    let aiOverallGrade = null;
+    let autoSaveTimer = null;
+    let toastTimeout = null;
+    let resetPending = false;
+    let resetTimer = null;
+    let pendingDeleteId = null;
+    let deleteTimer = null;
+
+    const DIALOGUE_TURNS = [
+      {
+        id: 1,
+        turnLabel: 'Lượt 1 – A',
+        phase: 'Tóm tắt + Quan điểm & Nhược điểm chính (~1p10s)',
+        role: 'A',
+        mode: 'Nâng cấp A2/B1 ➜ B2',
+        gram: 'G2: Passiv + Modalverb (Präsens)',
+        redemittel: 'Lass uns direkt mit dem Text anfangen • In dem Artikel geht es um die Frage, ob ... • Einerseits ..., andererseits ... • Meiner Meinung nach ... • Wie siehst du das?',
+        sourcePrompt: 'Hallo! Der Text spricht über Tiere als Geschenk zu Weihnachten oder zu einem Familienfest. Ein Tier macht Freude, aber man hat auch lange Verantwortung. Ich finde ein Tier als Überraschung nicht gut. Tiere sind Lebewesen und keine Sachen. Man darf Tiere nach den Feiertagen nicht einfach wie einen Pullover umtauschen. Wenn die Person nicht genug Zeit, Geld oder Platz hat, ist das sehr schlecht für das Tier und es kommt vielleicht ins Tierheim. Was denkst du? Würdest du ein Tier schenken?',
+        solution: 'Hallo! Lass uns direkt mit dem Text anfangen. In dem Artikel geht es um die Frage, ob Haustiere eine gute Geschenkidee zu Weihnachten oder zu einem Familienfest sind. Einerseits bringt ein Haustier viel Freude, andererseits ist es mit einer großen und langfristigen Verantwortung verbunden. Meiner Meinung nach ist ein Tier als Überraschungsgeschenk überhaupt keine gute Idee, denn Tiere sind Lebewesen und keine Handelsware. Tiere dürfen nach den Feiertagen nicht einfach wie ein Pullover umgetauscht werden. Wenn der Beschenkte nicht genug Zeit, Geld oder Platz hat, leidet am Ende vor allem das Tier – und landet vielleicht sogar im Tierheim. Wie siehst du das? Würdest du jemals ein Haustier verschenken?',
+        note: 'Redemittel hội thoại mở bài tự nhiên („Lass uns direkt mit dem Text anfangen“), từ vựng B2 („Handelsware“, „langfristige Verantwortung“) và Bị động Präsens chuẩn: „Tiere dürfen ... nicht einfach wie ein Pullover umgetauscht werden.“'
+      },
+      {
+        id: 2,
+        turnLabel: 'Lượt 1 – B',
+        phase: 'Phản hồi + Mua bộc phát/thương hại & Hỏi ngược ưu điểm (~50s)',
+        role: 'B',
+        mode: 'Nâng cấp A2/B1 ➜ B2',
+        gram: 'G3: Angaben im Mittelfeld (TeKaMoLo)',
+        redemittel: 'Da stimme ich dir voll und ganz zu • Meiner Ansicht nach ... • Außerdem bleibt immer die Unsicherheit, ob ... • Allerdings frage ich mich: Gibt es deiner Meinung nach ...?',
+        sourcePrompt: 'Hallo! Ich bin auch deiner Meinung und möchte kein Tier als Überraschung schenken. Oft gibt es Probleme schon beim Kauf. Viele Leute kaufen ein Haustier [Wann: kurz vor Weihnachten | Warum: aus Mitleid oder Leichtfertigkeit | Wie: sehr spontan | Wo: im Tiergeschäft]. Man weiß auch nicht sicher, ob die Person dieses Tier selbst wollte und ob Tier und Mensch sich verstehen. Aber gibt es vielleicht Situationen, wo ein Haustier doch ein gutes Geschenk ist?',
+        solution: 'Hallo! Da stimme ich dir voll und ganz zu – ich würde auch niemals ein Tier einfach als Überraschung verschenken. Meiner Ansicht nach entstehen die Probleme oft schon beim Kauf. Viele Leute kaufen kurz vor Weihnachten aus Mitleid oder Leichtfertigkeit sehr spontan im Tiergeschäft ein Haustier. Außerdem bleibt immer die Unsicherheit, ob der Beschenkte sich wirklich dieses Tier ausgesucht hätte und ob Tier und Mensch sich überhaupt verstehen. Allerdings frage ich mich: Gibt es deiner Meinung nach Situationen, in denen ein Haustier doch ein gutes Geschenk wäre?',
+        note: 'Phản hồi đồng tình rất tự nhiên („Da stimme ich dir voll und ganz zu“), đúng TeKaMoLo: kurz vor Weihnachten (Te) → aus Mitleid oder Leichtfertigkeit (Ka) → sehr spontan (Mo) → im Tiergeschäft (Lo), và có đại từ phản thân „sich ausgesucht hätte“.'
+      },
+      {
+        id: 3,
+        turnLabel: 'Lượt 2 – A',
+        phase: 'Bắt ý + Ưu điểm (Trẻ em & Người lớn tuổi) + Phản biện trẻ nhanh chán (~1p)',
+        role: 'A',
+        mode: 'Nâng cấp A2/B1 ➜ B2',
+        gram: 'G1: Wem ... der (Dat ➜ Nom)',
+        redemittel: 'Das ist ein sehr wichtiger Punkt, den du da ansprichst! • Auf der einen Seite ..., auf der anderen Seite sehe ich das trotzdem kritisch ... • Hast du selbst schon einmal erlebt, dass ...?',
+        sourcePrompt: 'Das ist ein guter Punkt! Natürlich hat ein Haustier große Vorteile: Für Kinder ist es gut für die Erziehung, weil sie Verantwortung lernen. Und für ältere Verwandte ist ein Hund gut für die Gesundheit. Jemandem fehlen im Alter Gesellschaft und Bewegung. Er bleibt durch tägliche Spaziergänge mit einem Hund fit und gesund. Aber ich finde es trotzdem nicht gut, wenn man spontan entscheidet. Bei Kindern sieht man oft, dass sie schnell kein Interesse mehr haben und am Ende die Eltern die ganze Arbeit machen müssen. Hast du schon mal erlebt, dass jemand mit einem geschenkten Tier überfordert war?',
+        solution: 'Das ist ein sehr wichtiger Punkt, den du da ansprichst! Auf der einen Seite hat ein Haustier natürlich große Vorteile: Für Kinder besitzt es einen hohen pädagogischen Wert, weil sie lernen, Verantwortung zu übernehmen. Und auch für ältere Verwandte kann ein Hund ein echtes Stück Gesundheit bedeuten. Wem im Alter Gesellschaft und Bewegung fehlen, der bleibt durch tägliche Spaziergänge mit einem Hund fit und gesund. Auf der anderen Seite sehe ich das trotzdem kritisch, wenn die Entscheidung spontan getroffen wird. Gerade bei Kindern zeigt die Erfahrung, dass die erste Begeisterung oft schnell verfliegt und am Ende die Eltern die ganze Arbeit übernehmen müssen. Hast du selbst schon einmal erlebt, dass jemand mit einem geschenkten Tier überfordert war?',
+        note: 'Khung cân bằng hai chiều cực chuẩn B2 („Auf der einen Seite ... Auf der anderen Seite ...“) + Mệnh đề quan hệ khác cách Dativ „Wem“ → bắt buộc giữ Nominativ „der“.'
+      },
+      {
+        id: 4,
+        turnLabel: 'Lượt 2 – B',
+        phase: 'Ví dụ thực tế + Rủi ro người lớn tuổi & Hỏi giải pháp (~1p)',
+        role: 'B',
+        mode: 'Dịch đoạn Việt – Đức B2',
+        gram: 'G2: Passiv + Modalverb (Präteritum)',
+        redemittel: 'Ja, leider! Dazu fällt mir sofort ein Beispiel aus meinem Umfeld ein • Außerdem muss man vorher bedenken ... • Was würdest du stattdessen empfehlen? Welche Alternativen könntest du dir vorstellen?',
+        sourcePrompt: 'Có chứ, thật đáng tiếc! Nhắc đến chuyện này tôi nhớ ngay tới một ví dụ xung quanh mình: Một gia đình hàng xóm của tôi đã từng tặng cho các con họ một chú chó nhỏ vào dịp Giáng sinh. Lúc đầu niềm vui rất lớn, nhưng chỉ sau vài tuần bọn trẻ không còn hứng thú với việc dắt chó đi dạo hằng ngày nữa. Vài tháng sau lễ Giáng sinh, chú chó con của họ đã phải bị đưa vào trại cứu hộ động vật. Ngoài ra, với người thân lớn tuổi cũng cần phải suy nghĩ trước xem ai sẽ chăm sóc con vật nếu một ngày họ bị ốm. Vậy bạn sẽ gợi ý điều gì thay thế? Bạn có thể nghĩ ra giải pháp nào nếu ai đó thực sự khao khát có một chú chó hoặc một chú mèo?',
+        solution: 'Ja, leider! Dazu fällt mir sofort ein Beispiel aus meinem Umfeld ein: Eine Familie aus meiner Nachbarschaft hat ihren Kindern einmal zu Weihnachten einen kleinen Hund geschenkt. Am Anfang war die Freude riesig, aber schon nach wenigen Wochen hatten die Kinder keine Lust mehr auf das tägliche Gassi-Gehen. Einige Monate nach Weihnachten musste ihr junger Hund im Tierheim abgegeben werden. Außerdem muss man auch bei älteren Verwandten vorher bedenken, wer sich um das Tier kümmert, falls sie einmal krank werden. Was würdest du stattdessen empfehlen? Welche Alternativen könntest du dir vorstellen, wenn jemand sich wirklich sehnlichst einen Hund oder eine Katze wünscht?',
+        note: 'Dẫn ví dụ tự nhiên („Dazu fällt mir sofort ein Beispiel aus meinem Umfeld ein“) + Bị động Präteritum chuẩn („musste ihr junger Hund im Tierheim abgegeben werden“) + Chuyển bóng sang giải pháp bằng Konjunktiv II.'
+      },
+      {
+        id: 5,
+        turnLabel: 'Lượt 3 – A',
+        phase: 'Giải pháp: Bàn bạc trước + Gutschein & Đồ dùng (~55s)',
+        role: 'A',
+        mode: 'Dịch đoạn Việt – Đức B2',
+        gram: 'G1: Wer ... (der) (Nom ➜ Nom)',
+        redemittel: 'Das ist wirklich ein trauriges Beispiel, das deutlich zeigt ... • Als sinnvolle Lösung würde ich vorschlagen, ... zu ... • Was hältst du von diesem Vorschlag?',
+        sourcePrompt: 'Đó thực sự là một ví dụ buồn cho thấy rõ ràng việc lên kế hoạch tốt quan trọng như thế nào. Như một giải pháp hợp lý, tôi sẽ đề xuất không bao giờ mua động vật một cách bí mật. Ai muốn tặng một con vật thì trước hết người đó nên bàn bạc kỹ quyết định này với người nhận. Nếu vẫn muốn đặt một món gì đó dưới cây thông Noel, người ta có thể tặng một phiếu quà tặng kèm một chú thú bông hoặc một cuốn sách hướng dẫn chăm sóc thú cưng. Sau dịp lễ, người nhận có thể tự bình tĩnh chọn một con vật thực sự phù hợp với mình. Bạn nghĩ sao về đề xuất này?',
+        solution: 'Das ist wirklich ein trauriges Beispiel, das deutlich zeigt, wie wichtig eine gute Planung ist. Als sinnvolle Lösung würde ich vorschlagen, ein Tier niemals heimlich zu kaufen. Wer ein Tier verschenken möchte, (der) sollte diese Entscheidung zuerst genau mit dem Beschenkten absprechen. Wenn man trotzdem etwas unter den Weihnachtsbaum legen möchte, könnte man zum Beispiel einen Gutschein zusammen mit einem Stofftier oder einem Ratgeber über Tierpflege verschenken. Dann kann der Beschenkte nach den Feiertagen selbst in Ruhe ein Tier aussuchen, das wirklich zu ihm passt. Was hältst du von diesem Vorschlag?',
+        note: 'Đề xuất giải pháp lịch sự bằng Konjunktiv II („würde ich vorschlagen“, „könnte man ... verschenken“) + G1 cùng Nominativ „Wer ... (der)“ + động từ B2 „absprechen“.'
+      },
+      {
+        id: 6,
+        turnLabel: 'Lượt 3 – B',
+        phase: 'Giải pháp: Tierpatenschaft + Chăm thử & Chốt Fazit (~55s)',
+        role: 'B',
+        mode: 'Dịch đoạn Việt – Đức B2',
+        gram: 'G1: Wen ... dem (Akk ➜ Dat)',
+        redemittel: 'Genau, das finde ich eine hervorragende Idee! • Auf diese Weise ... • Darüber hinaus / Außerdem ... • Zusammenfassend können wir uns also darauf einigen: ...',
+        sourcePrompt: 'Đúng rồi, tôi thấy đó là một ý tưởng xuất sắc! Bằng cách này sự bất ngờ vẫn đẹp, nhưng người ta tránh được những hậu quả xấu. Nếu thời gian hoặc không gian ở nhà không đủ, ngoài ra vẫn còn những giải pháp thay thế tốt khác. Ai cảm thấy áp lực bởi công việc hằng ngày với một con vật thì người ta có thể gợi ý cho người đó một sự bảo trợ động vật. Thêm vào đó, trẻ em trước hết có thể chăm sóc thử thú cưng của bạn bè để kiểm tra xem sự hứng thú có thực sự kéo dài không. Tóm lại chúng ta có thể thống nhất với nhau rằng: Thú cưng là một sự làm phong phú cuộc sống tuyệt vời, nhưng chỉ sau khi suy nghĩ kỹ lưỡng và bàn bạc trước – tuyệt đối không phải là một sự bất ngờ bộc phát!',
+        solution: 'Genau, das finde ich eine hervorragende Idee! Auf diese Weise bleibt die Überraschung schön, aber man vermeidet böse Folgen. Falls die Zeit oder der Platz zu Hause doch nicht reichen, gibt es darüber hinaus noch andere gute Alternativen. Wen die tägliche Arbeit mit einem Tier belastet, dem kann man eine Tierpatenschaft empfehlen. Außerdem könnten Kinder erst einmal das Haustier von Freunden zur Probe betreuen, um zu testen, ob das Interesse wirklich anhält. Zusammenfassend können wir uns also darauf einigen: Ein Haustier ist eine wunderbare Bereicherung, aber nur nach gründlicher Überlegung und vorheriger Absprache – niemals als spontane Überraschung!',
+        note: 'G1 khác cách Akk („Wen ... belastet“) → bắt buộc giữ Dativ („dem ... empfehlen“); cụm B2 tự nhiên „ob das Interesse wirklich anhält“ và câu chốt đồng thuận chuẩn telc B2.'
+      }
+    ];
+
+    /* =====================================================
+     * UTILITIES & UI HELPERS
+     * ===================================================== */
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => el.classList.remove('show'), 3800);
+    }
+
+    function updateSyncPill(state, text) {
+      const pill = document.getElementById('sync-pill');
+      if (!pill) return;
+      pill.className = 'sync-pill ' + (state || '');
+      pill.textContent = text;
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    }
+
+    function countWords(text) {
+      const cleaned = String(text || '').trim();
+      if (!cleaned) return 0;
+      return cleaned.split(/\s+/).filter(Boolean).length;
+    }
+
+    function formatShortTime(ts) {
+      if (!ts) return '';
+      try {
+        const d = new Date(ts);
+        return d.toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit' }) + ' ' +
+               d.toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' });
+      } catch (e) {
+        return '';
+      }
+    }
+
+    function scrollToCompiled() {
+      const target = document.getElementById('compiled-section');
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function switchResultTab(tabKey) {
+      ['student', 'ai', 'compare', 'model'].forEach(k => {
+        document.getElementById('tab-btn-' + k)?.classList.toggle('active', k === tabKey);
+        document.getElementById('panel-' + k)?.classList.toggle('active', k === tabKey);
+      });
+    }
+
+    function getSpeakerNames() {
+      const a = (document.getElementById('name-a')?.value || '').trim() || 'Person A';
+      const b = (document.getElementById('name-b')?.value || '').trim() || 'Person B';
+      return { A: a, B: b };
+    }
+
+    /* =====================================================
+     * CLOUD PERSISTENCE + LOCALSTORAGE FALLBACK (AUTO-SAVE)
+     * ===================================================== */
+    function readLocalRoster() {
+      try {
+        const raw = localStorage.getItem(LOCAL_ROSTER_KEY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        return Array.isArray(parsed) ? parsed : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function writeLocalRoster(list) {
+      try {
+        localStorage.setItem(LOCAL_ROSTER_KEY, JSON.stringify(list || []));
+      } catch (e) {
+        // Ignore storage quota errors
+      }
+    }
+
+    function activateLocalFallback() {
+      useLocalFallback = true;
+      submissionsList = readLocalRoster().sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
+      updateSyncPill('saved', '💾 Tự động lưu trên web (Trình duyệt)');
+      renderRoster();
+      const hasAnyInput = (document.getElementById('student-name')?.value || '').trim().length > 0 ||
+        DIALOGUE_TURNS.some(t => (document.getElementById('turn-' + t.id)?.value || '').trim().length > 0);
+      if (!activeDocId && !hasAnyInput && submissionsList.length > 0) {
+        selectSubmission(submissionsList[0].id, true);
+      }
+    }
+
+    function initFirebaseServices() {
+      try {
+        if (typeof __firebase_config !== 'undefined' && __firebase_config) {
+          const firebaseConfig = JSON.parse(__firebase_config);
+          const app = initializeApp(firebaseConfig);
+          auth = getAuth(app);
+          db = getFirestore(app);
+        }
+      } catch (err) {
+        console.error('Init storage error:', err);
+      }
+    }
+
+    async function startCloudSession() {
+      initFirebaseServices();
+      if (!auth || !db) {
+        activateLocalFallback();
+        return;
+      }
+
+      try {
+        updateSyncPill('syncing', '⏳ Đang kết nối lưu trực tuyến...');
+        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+          await signInWithCustomToken(auth, __initial_auth_token);
+        } else {
+          await signInAnonymously(auth);
+        }
+
+        onAuthStateChanged(auth, (user) => {
+          currentUser = user;
+          if (!user) return;
+          useLocalFallback = false;
+          updateSyncPill('saved', '☁️ Đã kết nối • Tự động lưu');
+          subscribeToRoster();
+        });
+      } catch (err) {
+        console.error('Cloud auth failed, switching to local save:', err);
+        activateLocalFallback();
+      }
+    }
+
+    function subscribeToRoster() {
+      if (!currentUser || !db) return;
+      if (unsubscribeSubmissions) unsubscribeSubmissions();
+
+      const colRef = collection(db, 'artifacts', appId, 'public', 'data', COLLECTION_NAME);
+      unsubscribeSubmissions = onSnapshot(
+        colRef,
+        (snapshot) => {
+          const items = [];
+          snapshot.forEach((docSnap) => {
+            items.push({ id: docSnap.id, ...docSnap.data() });
+          });
+          // Sort in JavaScript memory (newest updated first)
+          items.sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
+          submissionsList = items;
+          writeLocalRoster(items);
+          renderRoster();
+
+          // On initial open, automatically load the most recent saved student if form is untouched
+          const hasAnyInput = (document.getElementById('student-name')?.value || '').trim().length > 0 ||
+            DIALOGUE_TURNS.some(t => (document.getElementById('turn-' + t.id)?.value || '').trim().length > 0);
+          if (!activeDocId && !hasAnyInput && submissionsList.length > 0) {
+            selectSubmission(submissionsList[0].id, true);
+          }
+        },
+        (err) => {
+          console.error('Roster sync error, switching to local save:', err);
+          activateLocalFallback();
+        }
+      );
+    }
+
+    function renderRoster() {
+      const listEl = document.getElementById('roster-list');
+      const countEl = document.getElementById('roster-count');
+      if (!listEl || !countEl) return;
+
+      countEl.textContent = String(submissionsList.length);
+      if (submissionsList.length === 0) {
+        listEl.innerHTML = '<span class="roster-empty">Chưa có bài làm nào được lưu. Nhập tên học viên và bắt đầu viết để hệ thống tự động lưu lại trên web!</span>';
+        return;
+      }
+
+      listEl.innerHTML = submissionsList.map(item => {
+        const isActive = item.id === activeDocId;
+        const name = (item.studentName || '').trim() || 'Học viên chưa đặt tên';
+        const turnsObj = item.turns || {};
+        const doneCount = DIALOGUE_TURNS.filter(t => (turnsObj[t.id] || '').trim().length > 0).length;
+        const scoreBadge = item.aiOverallGrade && typeof item.aiOverallGrade.totalScore === 'number'
+          ? `<span class="chip-score">AI: ${item.aiOverallGrade.totalScore}/100</span>`
+          : '';
+        const timeStr = formatShortTime(item.updatedAt);
+        const delLabel = pendingDeleteId === item.id ? '⚠️ Xác nhận xóa?' : '✕';
+
+        return `
+          <div class="student-chip ${isActive ? 'active' : ''}" onclick="selectSubmission('${escapeHtml(item.id)}')">
+            <span><strong>${escapeHtml(name)}</strong></span>
+            <span class="chip-meta">(${doneCount}/6 lượt${timeStr ? ' • ' + escapeHtml(timeStr) : ''})</span>
+            ${scoreBadge}
+            <button type="button" class="chip-del" title="Xóa hồ sơ này" onclick="event.stopPropagation(); requestDeleteSubmission('${escapeHtml(item.id)}')">${delLabel}</button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function selectSubmission(docId, isSilent) {
+      const found = submissionsList.find(item => item.id === docId);
+      if (!found) return;
+
+      activeDocId = found.id;
+      document.getElementById('student-name').value = found.studentName || '';
+      document.getElementById('student-date').value = found.studentDate || '';
+      document.getElementById('teacher-name').value = found.teacherName || '';
+      document.getElementById('name-a').value = found.nameA || 'Person A';
+      document.getElementById('name-b').value = found.nameB || 'Person B';
+
+      const teacherBox = document.getElementById('teacher-feedback-box');
+      if (teacherBox) teacherBox.innerText = found.teacherFeedback || '';
+
+      const turnsObj = found.turns || {};
+      DIALOGUE_TURNS.forEach(t => {
+        const el = document.getElementById('turn-' + t.id);
+        if (el) el.value = turnsObj[t.id] || '';
+      });
+
+      try {
+        aiTurnGrades = found.aiTurnGradesJson ? JSON.parse(found.aiTurnGradesJson) : {};
+      } catch (e) {
+        aiTurnGrades = {};
+      }
+
+      aiOverallGrade = found.aiOverallGrade || null;
+
+      renderAllTurnAiBoxes();
+      renderOverallAiReport();
+      renderDialogue();
+      renderRoster();
+
+      if (!isSilent) {
+        showToast(`📂 Đã mở bài làm của „${found.studentName || 'Học viên chưa đặt tên'}“`);
+      }
+    }
+
+    function startNewStudent() {
+      clearTimeout(autoSaveTimer);
+      activeDocId = null;
+      aiTurnGrades = {};
+      aiOverallGrade = null;
+
+      document.getElementById('student-name').value = '';
+      document.getElementById('student-date').value = new Date().toLocaleDateString('vi-VN');
+      document.getElementById('name-a').value = 'Person A';
+      document.getElementById('name-b').value = 'Person B';
+      const teacherBox = document.getElementById('teacher-feedback-box');
+      if (teacherBox) teacherBox.innerText = '';
+
+      DIALOGUE_TURNS.forEach(t => {
+        const el = document.getElementById('turn-' + t.id);
+        if (el) el.value = '';
+      });
+
+      renderAllTurnAiBoxes();
+      renderOverallAiReport();
+      renderDialogue();
+      renderRoster();
+      document.getElementById('student-name')?.focus();
+      showToast('✨ Đã mở phiếu mới! Nhập tên học viên để tự động lưu hồ sơ riêng.');
+    }
+
+    function buildSubmissionPayload() {
+      const turns = {};
+      let doneCount = 0;
+      DIALOGUE_TURNS.forEach(t => {
+        const val = document.getElementById('turn-' + t.id)?.value || '';
+        turns[t.id] = val;
+        if (val.trim()) doneCount++;
+      });
+
+      const studentName = (document.getElementById('student-name')?.value || '').trim();
+      return {
+        studentName: studentName || 'Học viên chưa đặt tên',
+        studentDate: (document.getElementById('student-date')?.value || '').trim(),
+        teacherName: (document.getElementById('teacher-name')?.value || '').trim(),
+        nameA: (document.getElementById('name-a')?.value || '').trim() || 'Person A',
+        nameB: (document.getElementById('name-b')?.value || '').trim() || 'Person B',
+        teacherFeedback: document.getElementById('teacher-feedback-box')?.innerText || '',
+        turns,
+        doneCount,
+        aiTurnGradesJson: JSON.stringify(aiTurnGrades || {}),
+        aiOverallGrade: aiOverallGrade || null,
+        updatedAt: Date.now(),
+        ownerUid: currentUser?.uid || ''
+      };
+    }
+
+    function scheduleAutoSave() {
+      if (!useLocalFallback && (!currentUser || !db)) return;
+      const studentName = (document.getElementById('student-name')?.value || '').trim();
+      const hasWork = DIALOGUE_TURNS.some(t => (document.getElementById('turn-' + t.id)?.value || '').trim().length > 0);
+      if (!studentName && !hasWork && !activeDocId) return;
+
+      updateSyncPill('syncing', '⏳ Đang tự động lưu...');
+      clearTimeout(autoSaveTimer);
+      autoSaveTimer = setTimeout(() => {
+        saveCurrentToCloud(false);
+      }, 800);
+    }
+
+    async function saveCurrentToCloud(showNotice) {
+      const studentName = (document.getElementById('student-name')?.value || '').trim();
+      if (!studentName && showNotice) {
+        showToast('💡 Hãy nhập Tên học viên ở ô đầu trang để dễ tìm lại kết quả nhé!');
+      }
+
+      if (!activeDocId) {
+        activeDocId = 'stu_' + Date.now() + '_' + Math.random().toString(36).slice(2, 7);
+      }
+
+      const payload = buildSubmissionPayload();
+
+      // Always mirror locally so reloads never lose student work
+      const existingIdx = submissionsList.findIndex(item => item.id === activeDocId);
+      const localRecord = { id: activeDocId, ...payload };
+      if (existingIdx >= 0) {
+        submissionsList[existingIdx] = localRecord;
+      } else {
+        submissionsList.unshift(localRecord);
+      }
+      submissionsList.sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
+      writeLocalRoster(submissionsList);
+      renderRoster();
+
+      if (useLocalFallback || !currentUser || !db) {
+        updateSyncPill('saved', `💾 Đã lưu (${formatShortTime(payload.updatedAt)})`);
+        if (showNotice) {
+          showToast(`✅ Đã lưu hồ sơ & kết quả của „${payload.studentName}“ trên web!`);
+        }
+        return;
+      }
+
+      try {
+        updateSyncPill('syncing', '⏳ Đang đồng bộ...');
+        const docRef = doc(db, 'artifacts', appId, 'public', 'data', COLLECTION_NAME, activeDocId);
+        await setDoc(docRef, payload);
+        updateSyncPill('saved', `☁️ Đã lưu (${formatShortTime(payload.updatedAt)})`);
+        if (showNotice) {
+          showToast(`✅ Đã lưu hồ sơ & kết quả của „${payload.studentName}“ lên web!`);
+        }
+      } catch (err) {
+        console.error('Save error (kept locally):', err);
+        updateSyncPill('saved', `💾 Đã lưu cục bộ (${formatShortTime(payload.updatedAt)})`);
+        if (showNotice) showToast(`✅ Đã lưu hồ sơ của „${payload.studentName}“ trên trình duyệt!`);
+      }
+    }
+
+    async function requestDeleteSubmission(docId) {
+      if (pendingDeleteId !== docId) {
+        pendingDeleteId = docId;
+        renderRoster();
+        showToast('Bấm lại vào chữ „⚠️ Xác nhận xóa?“ trong 4 giây để xóa hồ sơ học viên này.');
+        clearTimeout(deleteTimer);
+        deleteTimer = setTimeout(() => {
+          pendingDeleteId = null;
+          renderRoster();
+        }, 4000);
+        return;
+      }
+
+      clearTimeout(deleteTimer);
+      pendingDeleteId = null;
+
+      submissionsList = submissionsList.filter(item => item.id !== docId);
+      writeLocalRoster(submissionsList);
+
+      if (!useLocalFallback && currentUser && db) {
+        try {
+          const docRef = doc(db, 'artifacts', appId, 'public', 'data', COLLECTION_NAME, docId);
+          await deleteDoc(docRef);
+        } catch (err) {
+          console.error('Cloud delete error:', err);
+        }
+      }
+
+      if (activeDocId === docId) {
+        startNewStudent();
+      } else {
+        renderRoster();
+      }
+      showToast('🗑️ Đã xóa hồ sơ khỏi danh sách lưu trên web.');
+    }
+
+    function handleMetaChange() {
+      renderDialogue();
+      scheduleAutoSave();
+    }
+
+    function handleTurnInput(id) {
+      renderDialogue();
+      scheduleAutoSave();
+    }
+
+    /* =====================================================
+     * GEMINI AI GRADING (EXPONENTIAL BACKOFF + STRUCTURED JSON)
+     * ===================================================== */
+    async function callGeminiStructured(systemPrompt, userPrompt, responseSchema) {
+      const apiKey = "";
+      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+
+      const payload = {
+        contents: [{ parts: [{ text: userPrompt }] }],
+        systemInstruction: { parts: [{ text: systemPrompt }] },
+        generationConfig: {
+          responseMimeType: "application/json",
+          responseSchema
+        }
+      };
+
+      const delays = [1000, 2000, 4000, 8000, 16000];
+      let lastError = null;
+
+      for (let attempt = 0; attempt <= delays.length; attempt++) {
+        try {
+          const response = await fetch(apiUrl, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+
+          if (!response.ok) {
+            if (attempt < delays.length && (response.status === 429 || response.status >= 500)) {
+              await new Promise(r => setTimeout(r, delays[attempt]));
+              continue;
+            }
+            throw new Error(`HTTP ${response.status}`);
+          }
+
+          const result = await response.json();
+          const text = result?.candidates?.[0]?.content?.parts?.[0]?.text;
+          if (!text) throw new Error('Empty AI response');
+          return JSON.parse(text);
+        } catch (err) {
+          lastError = err;
+          if (attempt < delays.length) {
+            await new Promise(r => setTimeout(r, delays[attempt]));
+          }
+        }
+      }
+      throw lastError || new Error('AI service unavailable');
+    }
+
+    async function gradeSingleTurn(turnId) {
+      const turn = DIALOGUE_TURNS.find(t => t.id === turnId);
+      const textVal = (document.getElementById('turn-' + turnId)?.value || '').trim();
+      if (!turn) return;
+
+      if (countWords(textVal) < 8) {
+        showToast(`⚠️ Bạn hãy viết đầy đủ đoạn tiếng Đức cho ${turn.turnLabel} (tối thiểu vài câu) trước khi nhờ AI chấm nhé!`);
+        return;
+      }
+
+      const btn = document.getElementById('btn-ai-' + turnId);
+      const box = document.getElementById('ai-turn-' + turnId);
+      if (btn) {
+        btn.disabled = true;
+        btn.textContent = '⏳ AI đang chấm...';
+      }
+      if (box) {
+        box.classList.add('open');
+        box.innerHTML = '<em>🤖 AI giám khảo telc B2 đang phân tích ngữ pháp, từ vựng B2 và sửa lỗi từng câu...</em>';
+      }
+
+      const systemPrompt = `Bạn là giám khảo chấm thi tiếng Đức telc B2 (trình độ trung bình đến khá) thân thiện, chính xác và tỉ mỉ.
+Nhiệm vụ: Chấm 1 lượt hội thoại của học viên theo chủ đề "Tiere – eine gute Geschenkidee?".
+Kiểm tra kỹ:
+1) Học viên có hoàn thành đủ các ý trong đề gốc (nâng cấp từ A2/B1 lên B2 hoặc dịch chính xác từ tiếng Việt) hay không.
+2) Học viên có áp dụng ĐÚNG điểm ngữ pháp Kapitel 4 bắt buộc hay không (chia động từ, cách Kasus, trật tự từ).
+3) Học viên có áp dụng các Redemittel hội thoại tự nhiên chuẩn telc B2 (phản hồi bạn thi, liên từ nối ý, câu hỏi tương tác cuối lượt) hay không.
+4) Chỉ rõ các lỗi ngữ pháp/chính tả/diễn đạt cụ thể và viết lại 1 phiên bản B2 tự nhiên dựa trên bài của học viên.
+Giải thích bằng tiếng Việt ngắn gọn, dễ hiểu; giữ nguyên các ví dụ sửa bằng tiếng Đức.`;
+
+      const userPrompt = `Thông tin lượt nói:
+- Lượt: ${turn.turnLabel} (${turn.phase})
+- Dạng bài: ${turn.mode}
+- Ngữ pháp bắt buộc: ${turn.gram}
+- Redemittel khuyến nghị cho lượt này: ${turn.redemittel}
+- Nội dung gốc cần nâng cấp/dịch: "${turn.sourcePrompt}"
+- Đáp án tham khảo B2: "${turn.solution}"
+
+Bài làm thực tế của học viên:
+"${textVal}"`;
+
+      const schema = {
+        type: "OBJECT",
+        properties: {
+          score: { type: "INTEGER" },
+          level: { type: "STRING" },
+          grammarPassed: { type: "BOOLEAN" },
+          grammarComment: { type: "STRING" },
+          strengths: { type: "ARRAY", items: { type: "STRING" } },
+          errors: {
+            type: "ARRAY",
+            items: {
+              type: "OBJECT",
+              properties: {
+                original: { type: "STRING" },
+                correction: { type: "STRING" },
+                explanation: { type: "STRING" }
+              },
+              required: ["original", "correction", "explanation"]
+            }
+          },
+          improvedVersion: { type: "STRING" },
+          advice: { type: "STRING" }
+        },
+        required: ["score", "level", "grammarPassed", "grammarComment", "strengths", "errors", "improvedVersion", "advice"]
+      };
+
+      try {
+        const feedback = await callGeminiStructured(systemPrompt, userPrompt, schema);
+        aiTurnGrades[turnId] = feedback;
+        renderTurnAiBox(turnId);
+        await saveCurrentToCloud(false);
+        showToast(`✅ AI đã chấm xong ${turn.turnLabel} (${feedback.score}/100) và tự động lưu kết quả!`);
+      } catch (err) {
+        if (box) {
+          box.innerHTML = '<span style="color:#9c1c36;">⚠️ AI tạm thời bận, bạn vui lòng bấm chấm lại sau vài giây nhé.</span>';
+        }
+        showToast('⚠️ Không thể kết nối AI lúc này, vui lòng thử lại.');
+      } finally {
+        if (btn) {
+          btn.disabled = false;
+          btn.textContent = `🤖 AI chấm ${turn.turnLabel.replace(' – ', '')}`;
+        }
+      }
+    }
+
+    function renderTurnAiBox(turnId) {
+      const box = document.getElementById('ai-turn-' + turnId);
+      if (!box) return;
+      const fb = aiTurnGrades[turnId];
+      if (!fb) {
+        box.classList.remove('open');
+        box.innerHTML = '';
+        return;
+      }
+
+      const strengthsHtml = (fb.strengths || []).length
+        ? `<div style="margin-bottom:6px;"><strong>🌟 Điểm tốt:</strong> ${(fb.strengths || []).map(s => escapeHtml(s)).join(' • ')}</div>`
+        : '';
+
+      const errorsHtml = (fb.errors || []).length
+        ? `<div><strong>🔧 Lỗi cần sửa:</strong><ul class="ai-err-list">${fb.errors.map(e =>
+            `<li><span class="err-wrong">${escapeHtml(e.original)}</span> ➜ <span class="err-right">${escapeHtml(e.correction)}</span> <span style="color:#524961;">(${escapeHtml(e.explanation)})</span></li>`
+          ).join('')}</ul></div>`
+        : '<div style="color:#1b5e35; margin-bottom:6px;"><strong>✨ Không phát hiện lỗi ngữ pháp nghiêm trọng!</strong></div>';
+
+      box.classList.add('open');
+      box.innerHTML = `
+        <div class="ai-turn-head">
+          <span><strong>🤖 Nhận xét AI (telc B2)</strong></span>
+          <div>
+            <span class="ai-gram-pill ${fb.grammarPassed ? 'ok' : 'warn'}">${fb.grammarPassed ? '✓ Đạt ngữ pháp K4' : '✗ Cần sửa ngữ pháp K4'}</span>
+            <span class="ai-score-badge">${fb.score}/100 • ${escapeHtml(fb.level)}</span>
+          </div>
+        </div>
+        <div style="margin-bottom:6px;"><strong>📐 Ngữ pháp bắt buộc:</strong> ${escapeHtml(fb.grammarComment)}</div>
+        ${strengthsHtml}
+        ${errorsHtml}
+        <div class="ai-improved">
+          <strong style="font-family:'Segoe UI',sans-serif; font-size:12px; color:#1b5e35; display:block; margin-bottom:3px;">✨ Phiên bản B2 đã chỉnh mượt từ bài của bạn:</strong>
+          ${escapeHtml(fb.improvedVersion)}
+        </div>
+        <div style="margin-top:6px; color:#4b3664;"><strong>💡 Lời khuyên:</strong> ${escapeHtml(fb.advice)}</div>
+      `;
+    }
+
+    function renderAllTurnAiBoxes() {
+      DIALOGUE_TURNS.forEach(t => renderTurnAiBox(t.id));
+    }
+
+    async function gradeFullDialogue() {
+      const filledTurns = DIALOGUE_TURNS.map(t => ({
+        turn: t,
+        text: (document.getElementById('turn-' + t.id)?.value || '').trim()
+      })).filter(item => item.text.length > 0);
+
+      if (filledTurns.length === 0) {
+        showToast('⚠️ Bạn chưa viết lượt nào! Hãy điền bài ở Phần 3 rồi bấm AI chấm nhé.');
+        return;
+      }
+
+      const btnTop = document.getElementById('btn-ai-top');
+      const btnMain = document.getElementById('btn-ai-main');
+      [btnTop, btnMain].forEach(b => {
+        if (b) { b.disabled = true; b.textContent = '⏳ AI đang chấm cả bài...'; }
+      });
+
+      switchResultTab('ai');
+      scrollToCompiled();
+      const container = document.getElementById('ai-overall-container');
+      if (container) {
+        container.innerHTML = '<p style="padding:12px; color:#4b3664; font-weight:600;">🤖 Giám khảo AI telc B2 đang đọc toàn bộ 3 lượt nói, chấm điểm 4 tiêu chí và tổng hợp lỗi cần sửa...</p>';
+      }
+
+      const studentSubmissionText = DIALOGUE_TURNS.map(t => {
+        const val = (document.getElementById('turn-' + t.id)?.value || '').trim();
+        return `### ${t.turnLabel} [${t.mode} | ${t.gram} | ${t.phase}]\nBài viết của học viên: ${val || '(CHƯA LÀM)'}`;
+      }).join('\n\n');
+
+      const systemPrompt = `Bạn là giám khảo chấm thi nói telc Deutsch B2 (Teil 2: Diskussion – 3 lượt nói A <-> B, tổng ~6 phút) cho học viên trình độ B2 trung bình đến khá.
+Chấm điểm tổng thể công bằng theo 4 tiêu chí (mỗi tiêu chí tối đa 25 điểm, tổng 100 điểm):
+1) aufgabenbewaeltigung (0-25): Đủ ý Tóm tắt đề, Vorteile & Nachteile, Ví dụ thực tế, 4 Giải pháp, Fazit và số lượt đã hoàn thành.
+2) grammatikK4 (0-25): Áp dụng chính xác 3 điểm ngữ pháp Kapitel 4 (G1: wer/wem/wen; G2: Passiv + Modalverb Präsens & Präteritum; G3: TeKaMoLo) cùng chia động từ/cách.
+3) wortschatzB2 (0-25): Khả năng nâng cấp từ vựng từ A2/B1 lên B2 và độ tự nhiên khi dịch Việt-Đức.
+4) interaktion (0-25): Áp dụng Redemittel hội thoại tự nhiên (mở lời, bắt ý phản hồi bạn thi, nối ý mượt mà, đặt câu hỏi tương tác cuối lượt, chốt đồng thuận Fazit).
+Trả về nhận xét bằng tiếng Việt rõ ràng, khích lệ nhưng chỉ ra lỗi cụ thể (kèm câu Đức sửa mẫu ngắn gọn cho từng lượt).`;
+
+      const userPrompt = `Chủ đề: "Tiere – eine gute Geschenkidee?" (telc B2, 3 lượt nói).\nHọc viên đã hoàn thành ${filledTurns.length}/6 lượt.\n\n${studentSubmissionText}`;
+
+      const schema = {
+        type: "OBJECT",
+        properties: {
+          totalScore: { type: "INTEGER" },
+          telcGrade: { type: "STRING" },
+          criteria: {
+            type: "OBJECT",
+            properties: {
+              aufgabenbewaeltigung: {
+                type: "OBJECT",
+                properties: { score: { type: "INTEGER" }, comment: { type: "STRING" } },
+                required: ["score", "comment"]
+              },
+              grammatikK4: {
+                type: "OBJECT",
+                properties: { score: { type: "INTEGER" }, comment: { type: "STRING" } },
+                required: ["score", "comment"]
+              },
+              wortschatzB2: {
+                type: "OBJECT",
+                properties: { score: { type: "INTEGER" }, comment: { type: "STRING" } },
+                required: ["score", "comment"]
+              },
+              interaktion: {
+                type: "OBJECT",
+                properties: { score: { type: "INTEGER" }, comment: { type: "STRING" } },
+                required: ["score", "comment"]
+              }
+            },
+            required: ["aufgabenbewaeltigung", "grammatikK4", "wortschatzB2", "interaktion"]
+          },
+          overallFeedback: { type: "STRING" },
+          turnSummaries: {
+            type: "ARRAY",
+            items: {
+              type: "OBJECT",
+              properties: {
+                turnLabel: { type: "STRING" },
+                status: { type: "STRING" },
+                keyFix: { type: "STRING" }
+              },
+              required: ["turnLabel", "status", "keyFix"]
+            }
+          },
+          nextSteps: { type: "ARRAY", items: { type: "STRING" } }
+        },
+        required: ["totalScore", "telcGrade", "criteria", "overallFeedback", "turnSummaries", "nextSteps"]
+      };
+
+      try {
+        const report = await callGeminiStructured(systemPrompt, userPrompt, schema);
+        report.gradedAt = Date.now();
+        aiOverallGrade = report;
+        renderOverallAiReport();
+        await saveCurrentToCloud(false);
+        renderRoster();
+        showToast(`🏆 AI đã chấm xong toàn bài: ${report.totalScore}/100 (${report.telcGrade}) và lưu lên web!`);
+      } catch (err) {
+        if (container) {
+          container.innerHTML = '<p style="color:#9c1c36;">⚠️ Không thể chấm AI lúc này do kết nối bận. Bạn hãy bấm thử lại nhé.</p>';
+        }
+        showToast('⚠️ Chấm AI chưa thành công, vui lòng bấm lại.');
+      } finally {
+        if (btnTop) { btnTop.disabled = false; btnTop.textContent = '🤖 AI Chấm Cả Bài'; }
+        if (btnMain) { btnMain.disabled = false; btnMain.textContent = '🤖 AI Chấm Toàn Bộ Bài'; }
+      }
+    }
+
+    function renderOverallAiReport() {
+      const container = document.getElementById('ai-overall-container');
+      if (!container) return;
+
+      if (!aiOverallGrade) {
+        container.innerHTML = `
+          <p style="margin:0; color:var(--text-muted); font-style:italic;">
+            Chưa có kết quả chấm AI tổng thể cho hồ sơ này. Sau khi viết bài ở Phần 3, hãy bấm <strong>„🤖 AI Chấm Toàn Bộ Bài“</strong> để nhận bảng điểm 4 tiêu chí chuẩn telc B2 và tự động lưu lại trên web.
+          </p>
+        `;
+        return;
+      }
+
+      const r = aiOverallGrade;
+      const c = r.criteria || {};
+      const turnRows = (r.turnSummaries || []).map(item => `
+        <tr>
+          <td><strong>${escapeHtml(item.turnLabel)}</strong></td>
+          <td>${escapeHtml(item.status)}</td>
+          <td>${escapeHtml(item.keyFix)}</td>
+        </tr>
+      `).join('');
+
+      const stepsHtml = (r.nextSteps || []).map(s => `<li>${escapeHtml(s)}</li>`).join('');
+
+      container.innerHTML = `
+        <div class="ai-overall-card">
+          <div class="ai-overall-banner">
+            <div>
+              <div style="font-size:12px; opacity:0.88; text-transform:uppercase; font-weight:700;">BÁO CÁO CHẤM ĐIỂM AI – TELC DEUTSCH B2</div>
+              <div style="font-size:16px; font-weight:700; margin-top:2px;">Xếp loại: ${escapeHtml(r.telcGrade)} ${r.gradedAt ? '• Chấm lúc ' + escapeHtml(formatShortTime(r.gradedAt)) : ''}</div>
+            </div>
+            <div class="ai-big-score">${r.totalScore} / 100</div>
+          </div>
+
+          <div class="ai-criteria-grid">
+            <div class="ai-crit-item">
+              <strong>1. Nội dung &amp; Cấu trúc telc B2 (${c.aufgabenbewaeltigung?.score ?? '-'}/25):</strong><br/>
+              ${escapeHtml(c.aufgabenbewaeltigung?.comment || '')}
+            </div>
+            <div class="ai-crit-item">
+              <strong>2. Ngữ pháp Kapitel 4 (${c.grammatikK4?.score ?? '-'}/25):</strong><br/>
+              ${escapeHtml(c.grammatikK4?.comment || '')}
+            </div>
+            <div class="ai-crit-item">
+              <strong>3. Từ vựng &amp; Nâng cấp B2 (${c.wortschatzB2?.score ?? '-'}/25):</strong><br/>
+              ${escapeHtml(c.wortschatzB2?.comment || '')}
+            </div>
+            <div class="ai-crit-item">
+              <strong>4. Tương tác &amp; Mạch 3 lượt (${c.interaktion?.score ?? '-'}/25):</strong><br/>
+              ${escapeHtml(c.interaktion?.comment || '')}
+            </div>
+          </div>
+
+          <div class="ai-overall-body">
+            <p style="margin-top:0;"><strong>📝 Nhận xét tổng quan:</strong> ${escapeHtml(r.overallFeedback)}</p>
+
+            ${turnRows ? `
+              <table class="doc-table" style="font-family:'Segoe UI',sans-serif; font-size:13px; margin:10px 0 12px;">
+                <thead>
+                  <tr>
+                    <th width="16%">Lượt</th>
+                    <th width="22%">Đánh giá</th>
+                    <th width="62%">Điểm cần chú ý / Sửa chính</th>
+                  </tr>
+                </thead>
+                <tbody>${turnRows}</tbody>
+              </table>
+            ` : ''}
+
+            ${stepsHtml ? `<div><strong>🎯 3 bước cải thiện để đạt điểm cao khi thi nói:</strong><ul style="margin:5px 0 0; padding-left:20px;">${stepsHtml}</ul></div>` : ''}
+          </div>
+        </div>
+      `;
+    }
+
+    /* =====================================================
+     * DIALOGUE RENDERING, SOLUTIONS & RESET
+     * ===================================================== */
+    function populateInlineSolutions() {
+      DIALOGUE_TURNS.forEach(t => {
+        const box = document.getElementById('sol-' + t.id);
+        if (!box) return;
+        box.innerHTML = `
+          <strong>✅ Musterlösung B2 đầy đủ (${escapeHtml(t.turnLabel)}):</strong><br/>
+          „${escapeHtml(t.solution)}“
+          <span class="sol-note">💡 Điểm ăn tiền B2 &amp; Ngữ pháp: ${escapeHtml(t.note)}</span>
+        `;
+      });
+    }
+
+    function toggleInlineSolution(id, btn) {
+      const box = document.getElementById('sol-' + id);
+      const turn = DIALOGUE_TURNS.find(item => item.id === id);
+      const label = turn ? turn.turnLabel.replace(' – ', '') : ('câu ' + id);
+      if (!box) return;
+      const isOpen = box.classList.toggle('open');
+      btn.textContent = isOpen ? `🙈 Ẩn Musterlösung ${label}` : `👁️ Xem Musterlösung ${label}`;
+    }
+
+    function requestReset() {
+      const btn = document.getElementById('btn-reset');
+      if (!resetPending) {
+        resetPending = true;
+        btn.textContent = '⚠️ Bấm lần nữa để xóa';
+        showToast('Bấm lại trong 4 giây để xóa trắng 6 ô viết của hồ sơ hiện tại.');
+        clearTimeout(resetTimer);
+        resetTimer = setTimeout(() => {
+          resetPending = false;
+          btn.textContent = '🗑️ Xóa trắng ô';
+        }, 4000);
+        return;
+      }
+
+      clearTimeout(resetTimer);
+      resetPending = false;
+      btn.textContent = '🗑️ Xóa trắng ô';
+      DIALOGUE_TURNS.forEach(t => {
+        const el = document.getElementById('turn-' + t.id);
+        if (el) el.value = '';
+      });
+      aiTurnGrades = {};
+      aiOverallGrade = null;
+      renderAllTurnAiBoxes();
+      renderOverallAiReport();
+      renderDialogue();
+      scheduleAutoSave();
+      showToast('Đã xóa trắng 6 ô viết để làm lại.');
+    }
+
+    function renderDialogue() {
+      const studentContainer = document.getElementById('compiled-script');
+      const compareContainer = document.getElementById('compare-list');
+      const modelContainer = document.getElementById('model-script');
+      if (!studentContainer || !compareContainer || !modelContainer) return;
+
+      const speakers = getSpeakerNames();
+      let doneCount = 0;
+      let totalWords = 0;
+      let studentHtml = '';
+      let compareHtml = '';
+      let modelHtml = '';
+
+      DIALOGUE_TURNS.forEach(t => {
+        const inputEl = document.getElementById('turn-' + t.id);
+        const statusEl = document.getElementById('status-' + t.id);
+        const wcEl = document.getElementById('wc-' + t.id);
+        const rawVal = (inputEl ? inputEl.value : '').trim();
+        const words = countWords(rawVal);
+        totalWords += words;
+
+        if (wcEl) wcEl.textContent = `${words} từ`;
+
+        if (rawVal) {
+          doneCount++;
+          if (inputEl) inputEl.classList.add('is-filled');
+          if (statusEl) {
+            const aiTag = aiTurnGrades[t.id] ? ` • AI: ${aiTurnGrades[t.id].score}/100` : '';
+            statusEl.textContent = `✓ Đã viết (${words} từ${aiTag})`;
+            statusEl.classList.add('done');
+          }
+        } else {
+          if (inputEl) inputEl.classList.remove('is-filled');
+          if (statusEl) {
+            statusEl.textContent = 'Chưa viết';
+            statusEl.classList.remove('done');
+          }
+        }
+
+        const spName = t.role === 'A' ? speakers.A : speakers.B;
+        const studentBody = rawVal
+          ? `„${escapeHtml(rawVal)}“`
+          : `<span class="missing-slot">[${escapeHtml(t.turnLabel)} – bạn chưa viết đoạn ${escapeHtml(t.mode)} / ${escapeHtml(t.gram)}]</span>`;
+
+        studentHtml += `
+          <div class="script-line ${t.role === 'B' ? 'is-b' : ''}">
+            <span class="script-speaker">${escapeHtml(t.turnLabel)} – ${escapeHtml(spName)} (${escapeHtml(t.phase)}):</span>
+            ${studentBody}
+          </div>
+        `;
+
+        compareHtml += `
+          <div class="compare-item">
+            <div class="compare-head">
+              <span>${escapeHtml(t.turnLabel)} – ${escapeHtml(t.mode)}</span>
+              <span>${escapeHtml(t.gram)}</span>
+            </div>
+            <div class="compare-grid">
+              <div class="compare-col col-student">
+                <span class="col-label">✍️ Đoạn bạn tự viết (${words} từ)</span>
+                ${rawVal ? escapeHtml(rawVal) : '<span class="missing-slot">Bạn chưa điền lượt này.</span>'}
+              </div>
+              <div class="compare-col col-solution">
+                <span class="col-label">✅ Musterlösung chuẩn telc B2</span>
+                ${escapeHtml(t.solution)}
+                <span class="sol-note">💡 ${escapeHtml(t.note)}</span>
+              </div>
+            </div>
+          </div>
+        `;
+
+        modelHtml += `
+          <div class="script-line ${t.role === 'B' ? 'is-b' : ''}">
+            <span class="script-speaker">${escapeHtml(t.turnLabel)} – ${escapeHtml(spName)} (${escapeHtml(t.phase)}):</span>
+            „${escapeHtml(t.solution)}“
+          </div>
+        `;
+      });
+
+      studentContainer.innerHTML = studentHtml;
+      compareContainer.innerHTML = compareHtml;
+      modelContainer.innerHTML = modelHtml;
+
+      const pill = document.getElementById('progress-pill');
+      if (pill) {
+        const estMin = Math.max(0.5, Math.round((totalWords / 115) * 10) / 10);
+        pill.textContent = doneCount === DIALOGUE_TURNS.length
+          ? `🎉 Hoàn thành đủ 6/6 lượt (~${totalWords} từ • ~${estMin} phút nói)!`
+          : `Tiến độ: ${doneCount} / ${DIALOGUE_TURNS.length} lượt (${totalWords} từ)`;
+      }
+    }
+
+    /* =====================================================
+     * EXPORT (.DOC / .TXT / GOOGLE DOCS COPY)
+     * ===================================================== */
+    function buildDialoguePlainText() {
+      const speakers = getSpeakerNames();
+      const studentName = (document.getElementById('student-name')?.value || '').trim();
+      const studentDate = (document.getElementById('student-date')?.value || '').trim();
+
+      let lines = [
+        'TELC DEUTSCH B2 – DIALOG (3 LƯỢT NÓI DÀI / ~6 PHÚT): TIERE – EINE GUTE GESCHENKIDEE?',
+        '===================================================================================='
+      ];
+      if (studentName) lines.push('Học viên: ' + studentName);
+      if (studentDate) lines.push('Ngày: ' + studentDate);
+      if (aiOverallGrade) {
+        lines.push(`Điểm AI đánh giá: ${aiOverallGrade.totalScore}/100 (${aiOverallGrade.telcGrade})`);
+      }
+      lines.push('');
+      lines.push('--- 1. BÀI HỘI THOẠI 3 LƯỢT CỦA BẠN (DEIN TELC-B2-DIALOG) ---');
+      lines.push('');
+
+      DIALOGUE_TURNS.forEach(t => {
+        const spName = t.role === 'A' ? speakers.A : speakers.B;
+        const val = (document.getElementById('turn-' + t.id)?.value || '').trim() || `[${t.turnLabel} – chưa viết]`;
+        lines.push(`${t.turnLabel} – ${spName} (${t.phase}):`);
+        lines.push(`„${val}“`);
+        lines.push('');
+      });
+
+      if (aiOverallGrade) {
+        lines.push('--- 2. NHẬN XÉT CHẤM ĐIỂM AI ---');
+        lines.push(`Tổng điểm: ${aiOverallGrade.totalScore}/100 (${aiOverallGrade.telcGrade})`);
+        lines.push(`Nhận xét chung: ${aiOverallGrade.overallFeedback}`);
+        lines.push('');
+      }
+
+      lines.push('--- 3. TOÀN VĂN MẪU ĐỐI CHIẾU (MUSTERDIALOG B2) ---');
+      lines.push('');
+      DIALOGUE_TURNS.forEach(t => {
+        lines.push(`${t.turnLabel} (${t.gram}):`);
+        lines.push(`„${t.solution}“`);
+        lines.push('');
+      });
+
+      return lines.join('\n');
+    }
+
+    function buildDialogueWordHtml(includeExtras) {
+      const speakers = getSpeakerNames();
+      const studentName = (document.getElementById('student-name')?.value || '').trim() || '...................................';
+      const studentDate = (document.getElementById('student-date')?.value || '').trim() || '.../.../202...';
+
+      let studentRows = '';
+      let compareRows = '';
+
+      DIALOGUE_TURNS.forEach(t => {
+        const isB = t.role === 'B';
+        const spName = isB ? speakers.B : speakers.A;
+        const bg = isB ? '#fdf8fb' : '#faf9fc';
+        const leftCol = isB ? '#7a2e63' : '#4b3664';
+        const val = (document.getElementById('turn-' + t.id)?.value || '').trim();
+        const bodyHtml = val
+          ? `„${escapeHtml(val)}“`
+          : `<span style="color:#9b4d7d; font-style:italic;">[${escapeHtml(t.turnLabel)} – chưa viết]</span>`;
+
+        studentRows += `
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin-bottom:8pt;">
+            <tr>
+              <td bgcolor="${bg}" style="background-color:${bg}; border-left:3.5pt solid ${leftCol}; padding:7pt 10pt; font-family:'Times New Roman', serif; font-size:11.5pt; line-height:1.48; color:#1b1822;">
+                <p style="margin:0 0 3pt 0; font-weight:bold; color:${leftCol};">${escapeHtml(t.turnLabel)} – ${escapeHtml(spName)} (${escapeHtml(t.phase)}):</p>
+                <p style="margin:0;">${bodyHtml}</p>
+              </td>
+            </tr>
+          </table>
+        `;
+
+        if (includeExtras) {
+          compareRows += `
+            <tr>
+              <td bgcolor="#f8f6fb" style="background-color:#f8f6fb; border:1pt solid #cfc6de; padding:5pt 7pt; font-family:'Times New Roman', serif; font-size:10pt;"><strong>${escapeHtml(t.turnLabel)}</strong><br/><span style="color:#524961;">${escapeHtml(t.gram)}</span></td>
+              <td bgcolor="#ffffff" style="background-color:#ffffff; border:1pt solid #cfc6de; padding:5pt 7pt; font-family:'Times New Roman', serif; font-size:10.5pt;">${val ? escapeHtml(val) : '<em style="color:#9b4d7d;">Chưa điền</em>'}</td>
+              <td bgcolor="#f4fbf6" style="background-color:#f4fbf6; border:1pt solid #b5dcc2; padding:5pt 7pt; font-family:'Times New Roman', serif; font-size:10.5pt; color:#163d26;">${escapeHtml(t.solution)}</td>
+            </tr>
+          `;
+        }
+      });
+
+      let extraBlock = '';
+      if (includeExtras) {
+        const aiHtml = aiOverallGrade ? `
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin:14pt 0 10pt 0;">
+            <tr>
+              <td bgcolor="#eeebf4" style="background-color:#eeebf4; border-left:4pt solid #4b3664; padding:8pt 11pt; font-family:'Times New Roman', serif; font-size:11pt;">
+                <p style="margin:0 0 4pt 0; font-weight:bold; color:#4b3664;">KẾT QUẢ AI CHẤM ĐIỂM TELC B2: ${aiOverallGrade.totalScore}/100 (${escapeHtml(aiOverallGrade.telcGrade)})</p>
+                <p style="margin:0;">${escapeHtml(aiOverallGrade.overallFeedback)}</p>
+              </td>
+            </tr>
+          </table>
+        ` : '';
+
+        extraBlock = `
+          ${aiHtml}
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin:14pt 0 8pt 0;">
+            <tr>
+              <td bgcolor="#eef8f1" style="background-color:#eef8f1; border-left:4pt solid #21663c; padding:6pt 10pt; font-family:'Times New Roman', serif; font-size:12pt; font-weight:bold; color:#164f2c;">BẢNG ĐỐI CHIẾU TỪNG LƯỢT (BÀI CỦA BẠN vs. MUSTERLÖSUNG B2)</td>
+            </tr>
+          </table>
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin-bottom:12pt;">
+            <tr>
+              <th width="16%" bgcolor="#4b3664" style="background-color:#4b3664; color:#ffffff; border:1pt solid #4b3664; padding:6pt 7pt; font-family:'Times New Roman', serif; font-size:10pt; text-align:left;">Lượt</th>
+              <th width="42%" bgcolor="#4b3664" style="background-color:#4b3664; color:#ffffff; border:1pt solid #4b3664; padding:6pt 7pt; font-family:'Times New Roman', serif; font-size:10pt; text-align:left;">Bài bạn viết</th>
+              <th width="42%" bgcolor="#21663c" style="background-color:#21663c; color:#ffffff; border:1pt solid #21663c; padding:6pt 7pt; font-family:'Times New Roman', serif; font-size:10pt; text-align:left;">Musterlösung chuẩn B2</th>
+            </tr>
+            ${compareRows}
+          </table>
+        `;
+      }
+
+      return `
+        <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin-bottom:12pt;">
+          <tr>
+            <td bgcolor="#eeebf4" align="center" style="background-color:#eeebf4; border-top:3.5pt solid #4b3664; border-bottom:1pt solid #cfc6de; padding:12pt 14pt; text-align:center; font-family:'Times New Roman', serif;">
+              <p style="margin:0 0 4pt 0; font-size:10pt; font-weight:bold; color:#4b3664; text-transform:uppercase;">TELC DEUTSCH B2 – FERTIGER DIALOG (3 LƯỢT NÓI / ~6 PHÚT)</p>
+              <p style="margin:0 0 5pt 0; font-size:18pt; font-weight:bold; color:#000000;">Tiere – eine gute Geschenkidee?</p>
+              <p style="margin:0; font-size:11pt; color:#1b1822;"><strong>Học viên:</strong> ${escapeHtml(studentName)} &nbsp;|&nbsp; <strong>Ngày:</strong> ${escapeHtml(studentDate)}</p>
+            </td>
+          </tr>
+        </table>
+        ${studentRows}
+        ${extraBlock}
+      `;
+    }
+
+    function downloadDialogueDoc(includeExtras) {
+      const studentName = (document.getElementById('student-name')?.value || '').trim();
+      const safeName = studentName
+        ? '_' + studentName.replace(/[^a-zA-Z0-9\u00C0-\u1EF9]+/g, '_').replace(/^_|_$/g, '')
+        : '';
+      const suffix = includeExtras ? '_Loesung_AI' : '';
+      const wordDoc = `
+        <html xmlns:o="urn:schemas-microsoft-com:office:office"
+              xmlns:w="urn:schemas-microsoft-com:office:word"
+              xmlns="http://www.w3.org/TR/REC-html40">
+        <head>
+          <meta charset="utf-8" />
+          <title>telc B2 Dialog - Tiere als Geschenk</title>
+          <style>
+            @page { size: A4; margin: 1.8cm; }
+            body { font-family: 'Times New Roman', Times, serif; font-size: 11.5pt; color: #1b1822; }
+          </style>
+        </head>
+        <body>${buildDialogueWordHtml(includeExtras)}</body>
+        </html>
+      `;
+      const blob = new Blob(['\ufeff', wordDoc], { type: 'application/msword;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `telcB2_Dialog_3Luot_Tiere_als_Geschenk${safeName}${suffix}.doc`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast(includeExtras
+        ? '✅ Đã tải file Word gồm Bài làm + Đối chiếu Lösung & Điểm AI!'
+        : '📥 Đã lưu đoạn hội thoại 3 lượt của bạn dưới dạng file Word (.doc)!');
+    }
+
+    function downloadDialogueTxt() {
+      const studentName = (document.getElementById('student-name')?.value || '').trim();
+      const safeName = studentName
+        ? '_' + studentName.replace(/[^a-zA-Z0-9\u00C0-\u1EF9]+/g, '_').replace(/^_|_$/g, '')
+        : '';
+      const txt = buildDialoguePlainText();
+      const blob = new Blob(['\ufeff', txt], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `telcB2_Dialog_3Luot_Tiere_als_Geschenk${safeName}.txt`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('📄 Đã lưu file luyện nói (.txt) kèm Lösung!');
+    }
+
+    function copyUsingExecCommand(content, isHtml) {
+      const temp = document.createElement(isHtml ? 'div' : 'textarea');
+      temp.style.position = 'fixed';
+      temp.style.left = '-9999px';
+      temp.style.top = '0';
+      if (isHtml) {
+        temp.innerHTML = content;
+        document.body.appendChild(temp);
+        const range = document.createRange();
+        range.selectNodeContents(temp);
+        const sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        document.execCommand('copy');
+        sel.removeAllRanges();
+      } else {
+        temp.value = content;
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand('copy');
+      }
+      document.body.removeChild(temp);
+    }
+
+    function copyDialogueOnly() {
+      const text = buildDialoguePlainText();
+      copyUsingExecCommand(text, false);
+      showToast('📋 Đã copy toàn bộ kịch bản 3 lượt kèm đáp án đối chiếu!');
+    }
+
+    function buildLinedTable(labelText, userText, numLines, isTeacher) {
+      const headBg = isTeacher ? '#f3e0ed' : '#f6f4fa';
+      const headColor = isTeacher ? '#7a2e63' : '#4b3664';
+      const borderCol = isTeacher ? '#dfb8d2' : '#cfc6de';
+      const rowBg = isTeacher ? '#f9edf5' : '#ffffff';
+      const textCol = isTeacher ? '#7a2e63' : '#1b1822';
+
+      let rowsHtml = '';
+      if (userText && userText.trim().length > 0) {
+        const lines = userText.split('\n');
+        const total = Math.max(numLines, lines.length);
+        for (let i = 0; i < total; i++) {
+          const val = lines[i] ? escapeHtml(lines[i]) : '&nbsp;';
+          rowsHtml += `<tr><td bgcolor="${rowBg}" style="background-color:${rowBg}; border-bottom:1pt solid ${borderCol}; border-left:1pt solid ${borderCol}; border-right:1pt solid ${borderCol}; padding:4pt 8pt; height:20pt; font-family:'Times New Roman', serif; font-size:11pt; color:${textCol};">${val}</td></tr>`;
+        }
+      } else {
+        for (let i = 0; i < numLines; i++) {
+          rowsHtml += `<tr><td bgcolor="${rowBg}" style="background-color:${rowBg}; border-bottom:1pt solid ${borderCol}; border-left:1pt solid ${borderCol}; border-right:1pt solid ${borderCol}; padding:4pt 8pt; height:20pt; font-family:'Times New Roman', serif; font-size:11pt;">&nbsp;</td></tr>`;
+        }
+      }
+
+      return `
+        <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin-top:6pt; margin-bottom:8pt;">
+          <tr>
+            <td bgcolor="${headBg}" style="background-color:${headBg}; border:1pt solid ${borderCol}; padding:4pt 8pt; font-family:'Times New Roman', serif; font-size:10.5pt; font-weight:bold; color:${headColor};">${labelText}</td>
+          </tr>
+          ${rowsHtml}
+        </table>
+      `;
+    }
+
+    function buildExportHtml() {
+      const clone = document.getElementById('doc-root').cloneNode(true);
+      clone.querySelectorAll('.roster-panel').forEach(el => el.remove());
+
+      clone.querySelectorAll('.inline-input').forEach(inp => {
+        const orig = document.getElementById(inp.id);
+        const val = orig && orig.value.trim() ? escapeHtml(orig.value.trim()) : '................................';
+        const span = document.createElement('span');
+        span.innerHTML = val;
+        inp.parentNode.replaceChild(span, inp);
+      });
+
+      const header = clone.querySelector('.gdoc-header');
+      if (header) {
+        const kicker = header.querySelector('.gdoc-kicker')?.innerHTML || '';
+        const h1 = header.querySelector('h1')?.innerHTML || '';
+        const meta = header.querySelector('.gdoc-meta')?.innerHTML || '';
+        const wrap = document.createElement('div');
+        wrap.innerHTML = `
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin-bottom:12pt;">
+            <tr>
+              <td bgcolor="#eeebf4" align="center" style="background-color:#eeebf4; border-top:3.5pt solid #4b3664; border-bottom:1pt solid #cfc6de; padding:12pt 14pt; text-align:center; font-family:'Times New Roman', serif;">
+                <p style="margin:0 0 4pt 0; font-size:10pt; font-weight:bold; color:#4b3664; text-transform:uppercase;">${kicker}</p>
+                <p style="margin:0 0 6pt 0; font-size:19pt; font-weight:bold; color:#000000;">${h1}</p>
+                <p style="margin:0; font-size:11pt; color:#1b1822;">${meta}</p>
+              </td>
+            </tr>
+          </table>
+        `;
+        header.parentNode.replaceChild(wrap, header);
+      }
+
+      clone.querySelectorAll('.student-bar').forEach(tbl => {
+        tbl.setAttribute('width', '100%');
+        tbl.setAttribute('style', "width:100%; border-collapse:collapse; margin-bottom:14pt; font-family:'Times New Roman', serif; font-size:11pt;");
+        tbl.querySelectorAll('td').forEach(td => {
+          td.setAttribute('bgcolor', '#f8f6fb');
+          td.setAttribute('style', "background-color:#f8f6fb; border:1pt solid #cfc6de; padding:5pt 8pt; font-family:'Times New Roman', serif; font-size:11pt;");
+        });
+      });
+
+      clone.querySelectorAll('.section-title').forEach(el => {
+        const wrap = document.createElement('div');
+        wrap.innerHTML = `
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin:16pt 0 10pt 0;">
+            <tr>
+              <td bgcolor="#eeebf4" style="background-color:#eeebf4; border-left:4pt solid #4b3664; padding:6pt 10pt; font-family:'Times New Roman', serif; font-size:12.5pt; font-weight:bold; color:#4b3664;">${el.innerHTML}</td>
+            </tr>
+          </table>
+        `;
+        el.parentNode.replaceChild(wrap, el);
+      });
+
+      clone.querySelectorAll('.sub-heading').forEach(el => {
+        el.setAttribute('style', "font-family:'Times New Roman', serif; font-size:12pt; font-weight:bold; color:#4b3664; border-bottom:1pt solid #cfc6de; padding-bottom:3pt; margin:12pt 0 7pt 0;");
+      });
+
+      clone.querySelectorAll('.summary-box').forEach(el => {
+        const wrap = document.createElement('div');
+        wrap.innerHTML = `
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin-bottom:12pt;">
+            <tr>
+              <td bgcolor="#ffffff" style="background-color:#ffffff; border:1pt solid #cfc6de; border-left:3.5pt solid #4b3664; padding:9pt 12pt; font-family:'Times New Roman', serif; font-size:11pt; line-height:1.45;">${el.innerHTML}</td>
+            </tr>
+          </table>
+        `;
+        el.parentNode.replaceChild(wrap, el);
+      });
+
+      clone.querySelectorAll('.task-instruction-box').forEach(el => {
+        const wrap = document.createElement('div');
+        wrap.innerHTML = `
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin-bottom:10pt;">
+            <tr>
+              <td bgcolor="#eeebf4" style="background-color:#eeebf4; border:1pt solid #cfc6de; border-left:3.5pt solid #7a2e63; padding:8pt 11pt; font-family:'Times New Roman', serif; font-size:10.8pt; line-height:1.42;">${el.innerHTML}</td>
+            </tr>
+          </table>
+        `;
+        el.parentNode.replaceChild(wrap, el);
+      });
+
+      clone.querySelectorAll('.info-list-box').forEach(el => {
+        const isIndigo = el.classList.contains('indigo-box');
+        const bg = isIndigo ? '#edf1fa' : '#f8f6fb';
+        const bdr = isIndigo ? '#c2cde8' : '#cfc6de';
+        const left = isIndigo ? 'border-left:3.5pt solid #2f4375;' : '';
+        const wrap = document.createElement('div');
+        wrap.innerHTML = `
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin-bottom:12pt;">
+            <tr>
+              <td bgcolor="${bg}" style="background-color:${bg}; border:1pt solid ${bdr}; ${left} padding:8pt 12pt; font-family:'Times New Roman', serif; font-size:10.8pt; line-height:1.42;">${el.innerHTML}</td>
+            </tr>
+          </table>
+        `;
+        el.parentNode.replaceChild(wrap, el);
+      });
+
+      clone.querySelectorAll('.grammar-card').forEach(el => {
+        let bg = '#f8f6fb', bdr = '#cfc6de', left = '#4b3664';
+        if (el.classList.contains('g2')) { bg = '#f9edf5'; bdr = '#dfb8d2'; left = '#7a2e63'; }
+        if (el.classList.contains('g3')) { bg = '#edf1fa'; bdr = '#c2cde8'; left = '#2f4375'; }
+        const wrap = document.createElement('div');
+        wrap.innerHTML = `
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin-bottom:9pt;">
+            <tr>
+              <td bgcolor="${bg}" style="background-color:${bg}; border:1pt solid ${bdr}; border-left:3.5pt solid ${left}; padding:8pt 11pt; font-family:'Times New Roman', serif; font-size:10.8pt; line-height:1.4;">${el.innerHTML}</td>
+            </tr>
+          </table>
+        `;
+        el.parentNode.replaceChild(wrap, el);
+      });
+
+      clone.querySelectorAll('.telc-flow-strip').forEach(strip => {
+        const steps = Array.from(strip.querySelectorAll('.telc-step'));
+        const cells = steps.map(st => `<td width="33%" bgcolor="#f8f6fb" style="background-color:#f8f6fb; border:1pt solid #cfc6de; border-top:2.5pt solid #4b3664; padding:6pt 8pt; vertical-align:top; font-family:'Times New Roman', serif; font-size:10pt;">${st.innerHTML}</td>`).join('');
+        const wrap = document.createElement('div');
+        wrap.innerHTML = `<table width="100%" cellpadding="0" cellspacing="4" border="0" style="width:100%; border-collapse:collapse; margin-bottom:10pt;"><tr>${cells}</tr></table>`;
+        strip.parentNode.replaceChild(wrap, strip);
+      });
+
+      clone.querySelectorAll('.phase-bar').forEach(el => {
+        const wrap = document.createElement('div');
+        wrap.innerHTML = `
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin:14pt 0 9pt 0;">
+            <tr>
+              <td bgcolor="#4b3664" style="background-color:#4b3664; padding:6pt 10pt; font-family:'Times New Roman', serif; font-size:11pt; font-weight:bold; color:#ffffff;">${el.innerHTML}</td>
+            </tr>
+          </table>
+        `;
+        el.parentNode.replaceChild(wrap, el);
+      });
+
+      clone.querySelectorAll('table.doc-table').forEach(tbl => {
+        tbl.setAttribute('width', '100%');
+        tbl.setAttribute('style', "width:100%; border-collapse:collapse; margin:6pt 0 14pt 0; font-family:'Times New Roman', serif; font-size:10.3pt;");
+        tbl.querySelectorAll('th').forEach(th => {
+          th.setAttribute('bgcolor', '#4b3664');
+          th.setAttribute('style', "background-color:#4b3664; color:#ffffff; border:1pt solid #4b3664; padding:6pt 8pt; font-weight:bold; font-family:'Times New Roman', serif; font-size:10.3pt;");
+        });
+        tbl.querySelectorAll('tbody tr').forEach((tr, idx) => {
+          const rBg = idx % 2 === 1 ? '#f8f6fb' : '#ffffff';
+          tr.querySelectorAll('td').forEach(td => {
+            const align = td.style.textAlign ? `text-align:${td.style.textAlign};` : '';
+            td.setAttribute('bgcolor', rBg);
+            td.setAttribute('style', `background-color:${rBg}; border:1pt solid #cfc6de; padding:5pt 8pt; font-family:'Times New Roman', serif; font-size:10.3pt; ${align}`);
+          });
+        });
+      });
+
+      clone.querySelectorAll('.turn-card').forEach(card => {
+        const isB = card.classList.contains('role-b');
+        const turnId = card.getAttribute('data-turn');
+        const headBg = isB ? '#f6edf4' : '#eeebf4';
+        const roleCol = isB ? '#7a2e63' : '#4b3664';
+        const roleText = card.querySelector('.role-badge')?.innerHTML || '';
+        const modeEl = card.querySelector('.mode-badge');
+        const gramEl = card.querySelector('.gram-tag');
+        const srcBox = card.querySelector('.source-box');
+        const redeStrip = card.querySelector('.redemittel-strip');
+        const vocabStrip = card.querySelector('.vocab-hint-strip');
+        const liveVal = document.getElementById('turn-' + turnId)?.value || '';
+        const ansTable = buildLinedTable('✍️ Bài viết đầy đủ của học viên (tiếng Đức B2):', liveVal, 6, false);
+
+        const cardWrap = document.createElement('div');
+        cardWrap.innerHTML = `
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin-bottom:11pt; border:1pt solid #cfc6de;">
+            <tr>
+              <td bgcolor="${headBg}" style="background-color:${headBg}; border:1pt solid #cfc6de; padding:6pt 10pt; font-family:'Times New Roman', serif;">
+                <span style="font-weight:bold; font-size:11.3pt; color:${roleCol};">${roleText}</span>
+                &nbsp;&nbsp;<em>${modeEl ? modeEl.innerHTML : ''} | ${gramEl ? gramEl.innerHTML : ''}</em>
+              </td>
+            </tr>
+            <tr>
+              <td bgcolor="#ffffff" style="background-color:#ffffff; border:1pt solid #cfc6de; padding:8pt 10pt; font-family:'Times New Roman', serif; font-size:10.6pt; line-height:1.45;">
+                <div style="background-color:#f5f2fa; border-left:3pt solid ${roleCol}; padding:6pt 8pt; margin-bottom:6pt;">${srcBox ? srcBox.innerHTML : ''}</div>
+                ${redeStrip ? `<div style="background-color:#edf1fa; border-left:3pt solid #2f4375; padding:5pt 8pt; margin-bottom:6pt; font-size:10pt; color:#1f2d4f;">${redeStrip.innerHTML}</div>` : ''}
+                ${vocabStrip ? `<p style="margin:0 0 6pt 0; font-size:10pt; color:#3f3550;">${vocabStrip.innerHTML}</p>` : ''}
+                ${ansTable}
+              </td>
+            </tr>
+          </table>
+        `;
+        card.parentNode.replaceChild(cardWrap, card);
+      });
+
+      const compiled = clone.querySelector('.compiled-box');
+      if (compiled) {
+        const wrap = document.createElement('div');
+        wrap.innerHTML = buildDialogueWordHtml(true);
+        compiled.parentNode.replaceChild(wrap, compiled);
+      }
+
+      clone.querySelectorAll('.teacher-wrap').forEach(tw => {
+        const lbl = tw.querySelector('.teacher-head')?.innerHTML || '';
+        const area = tw.querySelector('.teacher-lines');
+        const linesCount = parseInt(area?.getAttribute('data-lines') || '6', 10);
+        const uText = area ? area.innerText : '';
+        const wrap = document.createElement('div');
+        wrap.innerHTML = buildLinedTable(lbl, uText, linesCount, true);
+        tw.parentNode.replaceChild(wrap, tw);
+      });
+
+      clone.querySelectorAll('.checklist').forEach(cl => {
+        const wrap = document.createElement('div');
+        wrap.innerHTML = `
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin-bottom:12pt;">
+            <tr>
+              <td bgcolor="#f8f6fb" style="background-color:#f8f6fb; border:1pt solid #cfc6de; padding:8pt 11pt; font-family:'Times New Roman', serif; font-size:10.8pt; line-height:1.45;">${cl.innerHTML}</td>
+            </tr>
+          </table>
+        `;
+        cl.parentNode.replaceChild(wrap, cl);
+      });
+
+      return clone.innerHTML;
+    }
+
+    function copyForGoogleDocs() {
+      const htmlBody = buildExportHtml();
+      const fullHtml = `<div style="font-family:'Times New Roman', Times, serif; color:#1b1822;">${htmlBody}</div>`;
+      copyUsingExecCommand(fullHtml, true);
+      showToast('✅ Đã copy toàn bộ phiếu (kèm bài viết, điểm AI & Lösung) giữ màu tím! Dán vào Docs bằng Ctrl + V.');
+    }
+
+    function exportToWord() {
+      const bodyContent = buildExportHtml();
+      const wordDoc = `
+        <html xmlns:o="urn:schemas-microsoft-com:office:office"
+              xmlns:w="urn:schemas-microsoft-com:office:word"
+              xmlns="http://www.w3.org/TR/REC-html40">
+        <head>
+          <meta charset="utf-8" />
+          <title>telc Deutsch B2 Hausaufgabe - Tiere als Geschenk</title>
+          <style>
+            @page { size: A4; margin: 1.7cm; }
+            body { font-family: 'Times New Roman', Times, serif; font-size: 11pt; color: #1b1822; }
+            p { margin: 0 0 6pt 0; }
+            ul { margin: 4pt 0 4pt 16pt; }
+          </style>
+        </head>
+        <body>${bodyContent}</body>
+        </html>
+      `;
+      const blob = new Blob(['\ufeff', wordDoc], { type: 'application/msword;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'telcB2_Hausaufgabe_3Luot_AI_Tiere_als_Geschenk.doc';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+      showToast('📥 Đã tải xong toàn bộ phiếu bài tập kèm Điểm AI & Musterlösung (.doc)!');
+    }
+
+    // Expose handlers to window for inline HTML attributes
+    Object.assign(window, {
+      scrollToCompiled,
+      copyForGoogleDocs,
+      exportToWord,
+      toggleInlineSolution,
+      switchResultTab,
+      handleMetaChange,
+      handleTurnInput,
+      gradeSingleTurn,
+      gradeFullDialogue,
+      downloadDialogueDoc,
+      downloadDialogueTxt,
+      copyDialogueOnly,
+      requestReset,
+      saveCurrentToCloud,
+      startNewStudent,
+      selectSubmission,
+      requestDeleteSubmission
+    });
+
+    window.onload = function () {
+      populateInlineSolutions();
+      renderDialogue();
+      renderOverallAiReport();
+      startCloudSession();
+    };
+  </script>
+</body>
+</html>
